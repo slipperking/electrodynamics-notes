@@ -221,3 +221,10 @@ $
     sigma(va(r)_S) = epsilon_0 [E_0 cos theta - E_0 (cos theta - 3 cos theta)] = 3 epsilon_0 E_0 cos theta. qedhere
   $
 ]
+Of seeming peculiarity is the induced surface charge due to a body with sharp edge-like singularities. In particular, permit the consideration of the following:
+#example[
+  Consider a charged conducting flat disk of radius $R$ enclosing a total charge $Q$, redistributed insofar as to be in electrostatic equilibrium. Determine the resulting surface charge density.
+] <ex:electric-charged-conducting-disk>
+#solution[to @ex:electric-charged-conducting-disk][
+  In order to contrive a solution via $E_"tot" ("int") = 0$ we may resort to an approximation of such a disk as a thin cylinder, or alternatively as an oblate spheroid (an ellipsoid with two equivalent principal semi-axes of length $R$ and a vanishing third of length $delta -> 0$).
+]

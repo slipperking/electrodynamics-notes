@@ -29,6 +29,6 @@ $
 $
 whence
 $
-  Phi_E (S) = integral.surf_S va(E) dot dif va(S) = q / (4 uppi epsilon_0) Omega_S (va(r)_0)
+  Phi_"E" (S) = integral.surf_S va(E) dot dif va(S) = q / (4 uppi epsilon_0) Omega_S (va(r)_0)
 $
 wherein Gauss' Law finds its exact expression for a single point charge $q$ at $va(r)_0$.
