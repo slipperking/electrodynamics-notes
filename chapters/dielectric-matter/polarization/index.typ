@@ -41,7 +41,7 @@ $
   &= integral.surf_S dif va(S) dot (va(P) times.o va(s)) - integral.triple_V (div va(P)) va(s) dif^3 r = integral.surf_S sigma_P (va(r)) va(s) dif S + integral.triple_V rho_P (va(r)) va(s) dif^3 r = va(p),
 $
 thus the integral of the polarization is the dipole moment of a dielectric. Further, following the Lorentz model, the polarization is microscopically identifiable as a measure _electric dipole moment volume density_ (much similar $va(tau)$ being a electric dipole moment surface density); mathematically,
-#claim[Lorentz model][
+#definition[Lorentz Model][
   For a microscopic cell $Omega$ at $va(r)$,
   $
     va(P)(va(r)) = 1 / (op("vol")Omega) integral.triple_Omega rho_"micro" (va(r)') va(xi) dif^3 r'.

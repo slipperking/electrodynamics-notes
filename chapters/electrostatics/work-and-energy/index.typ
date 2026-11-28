@@ -34,7 +34,7 @@ To demonstrate the utility of @eq:electrostatic-potential-energy, we precursoril
 ]
 #proof[
   //
-  If at some point $va(r)$ there were stable stationary equilibrium, then from @eq:electrostatic-potential-energy, we would require $V_"E" = q phi$ to have a local minimum thereat, which is impossible by @thm:maximum-principle.
+  If some point point charge had stable stationary equilibrium, then from @eq:electrostatic-potential-energy, we would require $V_"E" = q phi_"other"$ to have a local minimum thereat, which is impossible by the Maximum Principle (@thm:maximum-principle).
 ]
 The integral form of the electric potential permits for @eq:electrostatic-potential-energy-distribution to be rewritten as such:
 #theorem[Green's Reciprocity Relation][
