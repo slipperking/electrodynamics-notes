@@ -223,7 +223,7 @@ $ <eq:electrostatic-induction-boundary-conditions>
 ]
 Of seeming peculiarity is the induced surface charge due to a body with sharp edge-like singularities. In particular, permit the consideration of the following:
 #example[
-  Consider a charged conducting flat disk of radius $R$ enclosing a total charge $Q$, redistributed insofar as to be in electrostatic equilibrium. Determine the resulting surface charge density.
+  Consider a charged conducting flat disk of radius $R$ enclosing a total charge $Q > 0$, redistributed insofar as to be in electrostatic equilibrium. Determine the resulting surface charge density.
 ] <ex:electric-charged-conducting-disk>
 #solution[to @ex:electric-charged-conducting-disk][
   In order to contrive a solution via $E_"tot" ("int") = 0$ we may resort to an approximation of such a disk as a an oblate spheroid (an ellipsoid with two equivalent principal semi-axes of length $R$ and a lesser third). It will first be considered the case of a prolate spheroid and subsequently that of an oblate.
@@ -273,5 +273,39 @@ Of seeming peculiarity is the induced surface charge due to a body with sharp ed
   whence
   $
     sigma_"cond" (va(r)_S) = epsilon_0 evaluated(abs(dv(phi_"line", u)) sqrt((pdv(u, rho))^2 + (pdv(u, z))^2))_S.
+  $
+  As a function of $rho$ and $z$, the spheroid is implicitly given by
+  $
+    u(rho, z) = b,
+  $
+  thus writing $rho = rho(z)$,
+  $
+    0 = dv(, z)[u(rho(z), z)] = pdv(u, rho) dv(rho(z), z) + pdv(u, z), \
+    pdv(u, z) = -pdv(u, rho) dv(rho(z), z),
+  $
+  whereby
+  $
+    sigma_"cond" (va(r)_S) = epsilon_0 evaluated(abs(dv(phi_"line", u)) abs(pdv(u, rho)) sqrt(1 + (dv(rho(z), z))^2))_S.
+  $
+  We have from $b^2 = R^2 + L^2$ that
+  $
+    evaluated(pdv(phi_"line", u))_S = (Q \/ 2 L) / (4 uppi epsilon_0) [1 / (b + L) - 1 / (b - L)] = -Q / (4 uppi epsilon_0 R^2),
+  $ <eq:electric-charged-conducting-disk-1st>
+  and similarly that
+  $
+    evaluated(pdv(u, rho))_S &= evaluated(1/2 [pdv(, rho) (sqrt((L + z)^2 + rho^2) + sqrt((L - z)^2 + rho^2))])_S \
+    &= evaluated(rho/2 [1 / r_+ + 1 / r_-])_S = evaluated((b rho) / (r_+ r_-))_S = evaluated((b rho) / (b^2 - t^2))_S.
+  $
+  Results in @sec:electric-potential-of-a-charged-line-segment give $u t = -z L$, whence $t^2 = (z^2 L^2) / u^2$, thus
+  $
+    evaluated(pdv(u, rho))_S = (rho b^3) / (b^4 - z^2 (b^2 - R^2)) = (rho b^3) / (b^4 (rho^2 / R^2 + z^2 / b^2) - z^2 (b^2 - R^2)) = (rho b^3) / (b^4 rho^2 / R^2 + z^2 R^2).
+  $ <eq:electric-charged-conducting-disk-2nd>
+  Finally, $dv(rho(z), z)$ may be evaluated by
+  $
+    rho^2 / R^2 + z^2 / b^2 = 1 ==> (2 rho dif rho) / R^2 + (2 z dz) / b^2 = 0 ==> dv(rho(z), z) = -R^2 / b^2 z / rho,
+  $ <eq:electric-charged-conducting-disk-3rd>
+  whence
+  $
+    sigma_"cond" (va(r)_S) = epsilon_0 Q / (4 uppi epsilon_0 R^2) (rho b^3) / (b^4 rho^2 / R^2 + z^2 R^2) sqrt(1 + R^4 / b^4 z^2 / rho^2)
   $
 ]
