@@ -109,7 +109,7 @@ It is imperative to understand that this model of charge separation and rearrang
 
 All physical systems rearrange their charge distribution $rho$ in order to minimize their total energy $U_"tot"$, which we may assume comprises the electrostatic energy $U_"E"$ and the energy due to additional quantum mechanical processes. A perfect conductor introduces the implicit assumption that the latter contributes only negligibly to $U_"tot"$, except for their effect in defining and fixing the shape of the body. Therefore under these precursory conditions, the minimization of $U_"tot"$ is equivalent to the minimization of $U_"E"$. In consideration of the latter we have
 #theorem[Thomson's Theorem][
-  The total electrostatic energy $U_"E"$ of a perfectly conducting body (in the presence of a fixed external electric field $-grad phi_"ext"$) of fixed shape and total charge $Q$ is minimized when $Q$ is distributed throughout $V$ in a way rendering $phi$ constant.
+  The total electrostatic energy $U_"E"$ of a perfectly conducting body (in the presence of a fixed external electric field $-grad phi_"ext"$) of fixed shape and total charge $Q$ is minimized when $Q$ is distributed throughout $V$ in a way rendering $phi$ constant within the interior.
 ] <thm:thomsons-theorem-electrostatics>
 #proof[
   #let fncdv = $fdv(, rho(va(r)))$
@@ -166,7 +166,7 @@ with $vu(n)$ denoting the outward-facing unit normal vector. By @thm:thomsons-th
 $
   va(E)_"out" (va(r)_S) times vu(n) = 0, wide va(E)_"out" (va(r)_S) dot vu(n) = E_"out" (va(r)_S) = sigma(va(r)_S) / epsilon_0,\
   sigma(va(r)_S) = epsilon_0 E_"out" (va(r)_S)
-$
+$ <eq:electrostatic-induction-boundary-conditions>
 #example[
   Determine the generated electric potential $phi_"self"$ and the dipole moment due to a neutral origin-centered conducting sphere of radius $R$ in the presence of a constant external electric field $va(E)_0$. Then determine the surface charge density $sigma$.
 ] <ex:electrostatic-induction-neutral-conducting-sphere>
@@ -226,5 +226,52 @@ Of seeming peculiarity is the induced surface charge due to a body with sharp ed
   Consider a charged conducting flat disk of radius $R$ enclosing a total charge $Q$, redistributed insofar as to be in electrostatic equilibrium. Determine the resulting surface charge density.
 ] <ex:electric-charged-conducting-disk>
 #solution[to @ex:electric-charged-conducting-disk][
-  In order to contrive a solution via $E_"tot" ("int") = 0$ we may resort to an approximation of such a disk as a thin cylinder, or alternatively as an oblate spheroid (an ellipsoid with two equivalent principal semi-axes of length $R$ and a vanishing third of length $delta -> 0$).
+  In order to contrive a solution via $E_"tot" ("int") = 0$ we may resort to an approximation of such a disk as a an oblate spheroid (an ellipsoid with two equivalent principal semi-axes of length $R$ and a lesser third). It will first be considered the case of a prolate spheroid and subsequently that of an oblate.
+
+  The solution to such a distribution $sigma$ is difficult to determine through direct means. Thus, we will appeal to results given in @sec:electric-potential-of-a-charged-line-segment by virtue of the latter model.
+
+  The results given in the aforementioned implicate that for a uniform line charge distribution of length $2 L$ and density $Q / (2 L)$,
+  $
+    phi_"line" (u) = (Q \/ 2 L) / (4 uppi epsilon_0) ln (u + L) / (u - L),\
+    u = 1/2 (r_+ + r_-),
+  $
+  with equipotential surfaces at each prolate spheroid defined by $u = b$, where $b > L$ is a given constant. In particular, denote by $S$ the prolate spheroid of equatorial radius $R$ and polar radius $b = sqrt(R^2 + L^2)$.
+
+  Consider an isolated conducting body the surface whereof is the prolate spheroid $S$ as obtained earlier. Then it trivially follows that $S$ is an equipotential surface of the spheroidal conductor by the constant potential condition (@thm:thomsons-theorem-electrostatics). The intermediate value theorem allows us to vary the total charge of the conductor so that
+  $
+    evaluated(phi_"cond")_S =phi_"cond" (b) = (Q \/ 2 L) / (4 uppi epsilon_0) ln (b + L) / (b - L),
+  $
+  whence both $phi_"cond"$ and $phi_"line"$ are harmonic for $u in jexterior S$ (equivalently when $u > b$) and satisfy the boundary conditions
+  $
+    evaluated(phi_"cond")_S = evaluated(phi_"line")_S = (Q \/ 2 L) / (4 uppi epsilon_0) ln (b + L) / (b - L),\
+    evaluated(phi_"cond")_oo = evaluated(phi_"line")_oo = 0.
+  $
+  Letting $psi = phi_"cond" - phi_"line"$, which is harmonic, we have $forall epsilon > 0$, $exists r_0 > 0$ such that for any $r > r_0$,
+  $
+    abs(psi(u = r)) < epsilon.
+  $
+  Hence the Maximum Principle (@thm:maximum-principle) implies
+  $
+    abs(psi (u in (b, r))) < epsilon,
+  $
+  whence taking $r -> oo, epsilon -> 0$ gives $phi_"cond" = phi_"line"$ whensoever $u > b$. Therefore, Gauss' Law (@eq:gauss-law-integral) gives
+  $
+    Q("enc. by cond.") = -epsilon integral.surf grad phi_"cond" dot dif va(S) = -epsilon integral.surf grad phi_"line" dot dif va(S) = Q.
+  $
+  The boundary conditions @eq:electrostatic-induction-boundary-conditions imply that
+  $
+    sigma_"cond" (va(r)_S) = epsilon_0 E_"cond" (u = b^+) = epsilon_0 abs(evaluated(grad phi_"line")_S).
+  $
+  At a fixed $va(r)_S$, the vectors $vu(rho)$, $vu(z)$, and the azimuthally pointing $vu(phi)_"az"$ form an orthonormal basis, thus
+  $
+    grad = vu(rho) pdv(, rho) + vu(z) pdv(, z) + vu(phi)_"az" pdv(, (rho phiaz)),
+  $
+  whereby the symmetry of $phi_"line"$ gives
+  $
+    grad phi_"line" = vu(rho) pdv(phi_"line", rho) + vu(z) pdv(phi_"line", z) = vu(rho) dv(phi_"line", u) pdv(u, rho) + vu(z) dv(phi_"line", u) pdv(u, z),
+  $
+  whence
+  $
+    sigma_"cond" (va(r)_S) = epsilon_0 evaluated(abs(dv(phi_"line", u)) sqrt((pdv(u, rho))^2 + (pdv(u, z))^2))_S.
+  $
 ]

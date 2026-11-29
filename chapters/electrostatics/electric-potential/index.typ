@@ -47,12 +47,19 @@ i.e. $phi$ is harmonic. Consequently,
   For any finite charge-free region $R$, $phi$ attains its maximum and minimum on the boundary of $R$.
 ] <thm:maximum-principle>
 #proof[
-  For contradiction, assuming a local minimum is attained at some point $va(r)$ in the interior of $R$, then for a sufficiently small closed surface $S$ whose interior contains $va(r)$, for any exterior normal $vu(n)$, $pdv(phi, n) > 0$. Hence, Gauss' Law (@eq:gauss-law-integral) gives
+  For contradiction, assume a local extrema is attained at some point $va(r)$ in the interior of $R$.
+
+  Denote by $S_epsilon$ the sphere centered at $va(r)$ of radius $epsilon$, and subsequently define $M(epsilon)$ to be the average of $phi$ over $S_epsilon$:
   $
-    0 > integral.surf_S pdv(phi, n) dif S = integral.surf_S grad phi dot dif va(S) = -integral.surf_S va(E) dot dif va(S) = Q_"enc" / epsilon_0 = 0,
+    M(epsilon) = 1 / (4 uppi epsilon^2) integral.surf_(S_epsilon) phi(va(r)') dif S'.
   $
-  a contradiction. (The same argument is capable of being mirrored by considering instead $-phi$, to prove that no maximum therewithin exists.)
+  Gauss' Law (@eq:gauss-law-integral) then gives
+  $
+    dv(M, epsilon) = integral.surf_S_epsilon pdv(phi, n') dif S' = integral.surf_S_epsilon gradp phi dot dif va(S) = -Q_"enc" / epsilon_0 = 0,
+  $
+  whence $M(epsilon)$ is constant---a contradiction.
 ]
+(Note that the maximum principle applies to any harmonic function.)
 
 At times, it becomes incumbent to resolve the fundamental ambiguity---the reference point wherefrom the integral in @eq:electric-potential starts. The electric potential itself comprises no real physical significance, so for any given point a relocation of the starting point may be performed, as with the definition of potential energies in mechanics. There is a correspondence between its behavior and the characterization of altitude; wherein the reference point is commonly taken to be sea level. The only pertaining quantity wherein we are interested is the altitude difference between two points.
 
