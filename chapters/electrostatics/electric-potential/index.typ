@@ -4,6 +4,7 @@
   children: {
     include "boundary-conditions/index.typ"
     include "electric-field-lines/index.typ"
+    include "electric-potential-of-a-charged-line-segment/index.typ"
   },
 )
 In the electrostatic case, the electric field $va(E)$ is irrotational by @eq:gauss-law. Then Stokes' Theorem (@thm:stokes) implies that for any arbitrary surface $S$,
