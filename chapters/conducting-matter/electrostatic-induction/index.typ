@@ -311,7 +311,7 @@ $ <eq:electrostatic-induction-boundary-conditions>
   Consider an isolated conducting line segment of length $2 L$ carrying a total charge $Q > 0$. Determine its equilibrium line charge density.
 ] <ex:electric-charged-conducting-line-segment>
 #solution[to @ex:electric-charged-conducting-line-segment][
-  Such a line segment can be considered the approximation of an oblate spheroid with a vanishing equatorial radius. In particular,
+  Such a line segment can be considered the approximation of an prolate spheroid with a vanishing equatorial radius. In particular,
   $
     sigma(va(z)) = [lim_(R -> 0^+)] Q / (4 uppi L^2 R^2) L / sqrt(rho^2 / R^4 + z^2 / L^4),
   $
