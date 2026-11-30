@@ -307,6 +307,9 @@ $ <eq:electrostatic-induction-boundary-conditions>
     &= Q / (4 uppi b^2 R^2) b / sqrt(rho^2 / R^4 + z^2 / b^4). qedhere
   $
 ]
+#remark[
+  The line segment itself is inessential. The essential methodology is to find a harmonic function in the exterior, vanishing at infinity, one of whose equipotential surfaces coincides with the conducting surface. The uniform line charge was only the motivation for guessing such a function. Once such a potential is obtained, uniqueness and consistency with the conductor may be obtained by reproducing the intermediate value theorem argument. The generating distributions and geometries thereof are thus irrelevant.
+]
 #example[
   Consider an isolated conducting line segment of length $2 L$ carrying a total charge $Q > 0$. Determine its equilibrium line charge density.
 ] <ex:electric-charged-conducting-line-segment>
@@ -324,7 +327,7 @@ $ <eq:electrostatic-induction-boundary-conditions>
     &= lim_(R -> 0^+) 2 uppi rho [Q / (4 uppi L^2 R^2) L / sqrt(rho^2 / R^4 + z^2 / L^4)] R^2 / rho sqrt(rho^2 / R^4 + z^2 / L^4) = Q / (2 L). qedhere
   $
 ]
-Herein it transpires that the uniform line density distribution is already in electrostatic equilibrium.
+Herein it transpires that the uniform line density distribution is already in electrostatic equilibrium. (This is almost never the case in practical situations; closed cylinders with nonzero thickness, which commonly model wires, do not exhibit uniformity unless their radii are made to vanish.)
 
 Of seeming peculiarity is the induced surface charge due to a body with sharp edge-like singularities. In particular, permit the consideration of the following:
 #example[
@@ -333,6 +336,6 @@ Of seeming peculiarity is the induced surface charge due to a body with sharp ed
 #solution[to @ex:electric-charged-conducting-disk][
   In order to contrive a solution via $E_"tot" ("int") = 0$ we may resort to an approximation of such a disk as a an oblate spheroid (an ellipsoid with two equivalent principal semi-axes of length $R$ and a lesser third). The result for a prolate spheroid was given in @ex:electric-charged-conducting-prolate-spheroid. The extensibility of the result will transpire to be valid for oblates as well.
   #proof[of the validity of @ex:electric-charged-conducting-prolate-spheroid to $b < R$][
-    #lorem(2)
+    The line potential computed in @ex:electric-charged-conducting-prolate-spheroid may be considered
   ]
 ]
