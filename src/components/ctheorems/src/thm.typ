@@ -516,6 +516,9 @@
   /// -> content
   body,
 ) = {
+  if body == [] {
+    return body
+  }
   thm-qed-done.update(stack => {
     stack + (false,)
   })

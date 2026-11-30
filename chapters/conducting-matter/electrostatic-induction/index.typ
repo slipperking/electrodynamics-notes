@@ -165,7 +165,7 @@ $
 with $vu(n)$ denoting the outward-facing unit normal vector. By @thm:thomsons-theorem-electrostatics, whensoever in equilibrium $va(E)_"in" = 0$, whence
 $
   va(E)_"out" (va(r)_S) times vu(n) = 0, wide va(E)_"out" (va(r)_S) dot vu(n) = E_"out" (va(r)_S) = sigma(va(r)_S) / epsilon_0,\
-  sigma(va(r)_S) = epsilon_0 E_"out" (va(r)_S)
+  sigma(va(r)_S) = plus.minus epsilon_0 E_"out" (va(r)_S)
 $ <eq:electrostatic-induction-boundary-conditions>
 #example[
   Determine the generated electric potential $phi_"self"$ and the dipole moment due to a neutral origin-centered conducting sphere of radius $R$ in the presence of a constant external electric field $va(E)_0$. Then determine the surface charge density $sigma$.
@@ -221,13 +221,10 @@ $ <eq:electrostatic-induction-boundary-conditions>
     sigma(va(r)_S) = epsilon_0 [E_0 cos theta - E_0 (cos theta - 3 cos theta)] = 3 epsilon_0 E_0 cos theta. qedhere
   $
 ]
-Of seeming peculiarity is the induced surface charge due to a body with sharp edge-like singularities. In particular, permit the consideration of the following:
 #example[
-  Consider a charged conducting flat disk of radius $R$ enclosing a total charge $Q > 0$, redistributed insofar as to be in electrostatic equilibrium. Determine the resulting surface charge density.
-] <ex:electric-charged-conducting-disk>
-#solution[to @ex:electric-charged-conducting-disk][
-  In order to contrive a solution via $E_"tot" ("int") = 0$ we may resort to an approximation of such a disk as a an oblate spheroid (an ellipsoid with two equivalent principal semi-axes of length $R$ and a lesser third). It will first be considered the case of a prolate spheroid and subsequently that of an oblate.
-
+  Consider an isolated conducting prolate spheroid of equatorial radius $R$ and polar radius $b > R$ carrying a total charge $Q > 0$, redistributed insofar as to be in electrostatic equilibrium. Determine the resulting surface charge density.
+] <ex:electric-charged-conducting-prolate-spheroid>
+#solution[to @ex:electric-charged-conducting-prolate-spheroid][
   The solution to such a distribution $sigma$ is difficult to determine through direct means. Thus, we will appeal to results given in @sec:electric-potential-of-a-charged-line-segment by virtue of the latter model.
 
   The results given in the aforementioned implicate that for a uniform line charge distribution of length $2 L$ and density $Q / (2 L)$,
@@ -260,7 +257,7 @@ Of seeming peculiarity is the induced surface charge due to a body with sharp ed
   $
   The boundary conditions @eq:electrostatic-induction-boundary-conditions imply that
   $
-    sigma_"cond" (va(r)_S) = epsilon_0 E_"cond" (u = b^+) = epsilon_0 abs(evaluated(grad phi_"line")_S).
+    sigma (va(r)_S) = epsilon_0 E_"cond" (u = b^+) = epsilon_0 abs(evaluated(grad phi_"line")_S).
   $
   At a fixed $va(r)_S$, the vectors $vu(rho)$, $vu(z)$, and the azimuthally pointing $vu(phi)_"az"$ form an orthonormal basis, thus
   $
@@ -272,7 +269,7 @@ Of seeming peculiarity is the induced surface charge due to a body with sharp ed
   $
   whence
   $
-    sigma_"cond" (va(r)_S) = epsilon_0 evaluated(abs(dv(phi_"line", u)) sqrt((pdv(u, rho))^2 + (pdv(u, z))^2))_S.
+    sigma (va(r)_S) = epsilon_0 evaluated(abs(dv(phi_"line", u)) sqrt((pdv(u, rho))^2 + (pdv(u, z))^2))_S.
   $
   As a function of $rho$ and $z$, the spheroid is implicitly given by
   $
@@ -285,7 +282,7 @@ Of seeming peculiarity is the induced surface charge due to a body with sharp ed
   $
   whereby
   $
-    sigma_"cond" (va(r)_S) = epsilon_0 evaluated(abs(dv(phi_"line", u)) abs(pdv(u, rho)) sqrt(1 + (dv(rho(z), z))^2))_S.
+    sigma (va(r)_S) = epsilon_0 evaluated(abs(dv(phi_"line", u)) abs(pdv(u, rho)) sqrt(1 + (dv(rho(z), z))^2))_S.
   $
   We have from $b^2 = R^2 + L^2$ that
   $
@@ -298,14 +295,44 @@ Of seeming peculiarity is the induced surface charge due to a body with sharp ed
   $
   Results in @sec:electric-potential-of-a-charged-line-segment give $u t = -z L$, whence $t^2 = (z^2 L^2) / u^2$, thus
   $
-    evaluated(pdv(u, rho))_S = (rho b^3) / (b^4 - z^2 (b^2 - R^2)) = (rho b^3) / (b^4 (rho^2 / R^2 + z^2 / b^2) - z^2 (b^2 - R^2)) = (rho b^3) / (b^4 rho^2 / R^2 + z^2 R^2).
+    evaluated(pdv(u, rho))_S = (rho b^3) / (b^4 - z^2 (b^2 - R^2)) = (rho b^3) / (b^4 (rho^2 / R^2 + z^2 / b^2) - z^2 (b^2 - R^2)) = (rho b^3 R^2) / (rho^2 b^4 + z^2 R^4).
   $ <eq:electric-charged-conducting-disk-2nd>
   Finally, $dv(rho(z), z)$ may be evaluated by
   $
     rho^2 / R^2 + z^2 / b^2 = 1 ==> (2 rho dif rho) / R^2 + (2 z dz) / b^2 = 0 ==> dv(rho(z), z) = -R^2 / b^2 z / rho,
   $ <eq:electric-charged-conducting-disk-3rd>
-  whence
+  whence @eq:electric-charged-conducting-disk-1st, @eq:electric-charged-conducting-disk-2nd, and @eq:electric-charged-conducting-disk-3rd give
   $
-    sigma_"cond" (va(r)_S) = epsilon_0 Q / (4 uppi epsilon_0 R^2) (rho b^3) / (b^4 rho^2 / R^2 + z^2 R^2) sqrt(1 + R^4 / b^4 z^2 / rho^2)
+    sigma (va(r)_S) &= epsilon_0 Q / (4 uppi epsilon_0 R^2) (rho b^3 R^2) / (rho^2 b^4 + z^2 R^4) sqrt(1 + R^4 / b^4 z^2 / rho^2) = epsilon_0 Q / (4 uppi epsilon_0 R^2) (rho b^3 R^2) / (rho^2 b^4 + z^2 R^4) 1 / (b^2 rho) sqrt(b^4 rho^2 + R^4 z^2) \
+    &= Q / (4 uppi b^2 R^2) b / sqrt(rho^2 / R^4 + z^2 / b^4). qedhere
   $
+]
+#example[
+  Consider an isolated conducting line segment of length $2 L$ carrying a total charge $Q > 0$. Determine its equilibrium line charge density.
+] <ex:electric-charged-conducting-line-segment>
+#solution[to @ex:electric-charged-conducting-line-segment][
+  Such a line segment can be considered the approximation of an oblate spheroid with a vanishing equatorial radius. In particular,
+  $
+    sigma(va(z)) = [lim_(R -> 0^+)] Q / (4 uppi L^2 R^2) L / sqrt(rho^2 / R^4 + z^2 / L^4),
+  $
+  and thus
+  $
+    lambda(z) dz = dif Q = lim_(R -> 0^+) 2 uppi rho sqrt(dif rho^2 + dz^2),
+  $
+  $
+    lambda(z) &= lim_(R -> 0^+) 2 uppi rho [Q / (4 uppi L^2 R^2) L / sqrt(rho^2 / R^4 + z^2 / L^4)] sqrt(1 + R^4 / L^4 z^2 / rho^2) #tag[(by @eq:electric-charged-conducting-disk-3rd)] \
+    &= lim_(R -> 0^+) 2 uppi rho [Q / (4 uppi L^2 R^2) L / sqrt(rho^2 / R^4 + z^2 / L^4)] R^2 / rho sqrt(rho^2 / R^4 + z^2 / L^4) = Q / (2 L). qedhere
+  $
+]
+Herein it transpires that the uniform line density distribution is already in electrostatic equilibrium.
+
+Of seeming peculiarity is the induced surface charge due to a body with sharp edge-like singularities. In particular, permit the consideration of the following:
+#example[
+  Consider a charged conducting flat disk of radius $R$ enclosing a total charge $Q > 0$, redistributed insofar as to be in electrostatic equilibrium. Determine the resulting surface charge density.
+] <ex:electric-charged-conducting-disk>
+#solution[to @ex:electric-charged-conducting-disk][
+  In order to contrive a solution via $E_"tot" ("int") = 0$ we may resort to an approximation of such a disk as a an oblate spheroid (an ellipsoid with two equivalent principal semi-axes of length $R$ and a lesser third). The result for a prolate spheroid was given in @ex:electric-charged-conducting-prolate-spheroid. The extensibility of the result will transpire to be valid for oblates as well.
+  #proof[of the validity of @ex:electric-charged-conducting-prolate-spheroid to $b < R$][
+    #lorem(2)
+  ]
 ]
