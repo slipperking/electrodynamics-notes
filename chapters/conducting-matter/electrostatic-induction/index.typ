@@ -257,7 +257,7 @@ $ <eq:electrostatic-induction-boundary-conditions>
   $
   The boundary conditions @eq:electrostatic-induction-boundary-conditions imply that
   $
-    sigma (va(r)_S) = epsilon_0 E_"cond" (u = b^+) = epsilon_0 abs(evaluated(grad phi_"line")_S).
+    sigma (va(r)_S) = epsilon_0 E_"cond" (u = b^+) = epsilon_0 evaluated(norm(grad phi_"line"))_S.
   $
   At a fixed $va(r)_S$, the vectors $vu(rho)$, $vu(z)$, and the azimuthally pointing $vu(phi)_"az"$ form an orthonormal basis, thus
   $
@@ -304,7 +304,7 @@ $ <eq:electrostatic-induction-boundary-conditions>
   whence @eq:electric-charged-conducting-disk-1st, @eq:electric-charged-conducting-disk-2nd, and @eq:electric-charged-conducting-disk-3rd give
   $
     sigma (va(r)_S) &= epsilon_0 Q / (4 uppi epsilon_0 R^2) (rho b^3 R^2) / (rho^2 b^4 + z^2 R^4) sqrt(1 + R^4 / b^4 z^2 / rho^2) = epsilon_0 Q / (4 uppi epsilon_0 R^2) (rho b^3 R^2) / (rho^2 b^4 + z^2 R^4) 1 / (b^2 rho) sqrt(b^4 rho^2 + R^4 z^2) \
-    &= Q / (4 uppi b^2 R^2) b / sqrt(rho^2 / R^4 + z^2 / b^4). qedhere
+    &= Q / (4 uppi b R^2) 1 / sqrt(rho^2 / R^4 + z^2 / b^4). qedhere
   $
 ]
 #remark[
@@ -316,7 +316,7 @@ $ <eq:electrostatic-induction-boundary-conditions>
 #solution[to @ex:electric-charged-conducting-line-segment][
   Such a line segment can be considered the approximation of an prolate spheroid with a vanishing equatorial radius. In particular,
   $
-    sigma(va(z)) = [lim_(R -> 0^+)] Q / (4 uppi L^2 R^2) L / sqrt(rho^2 / R^4 + z^2 / L^4),
+    sigma(va(z)) = [lim_(R -> 0^+)] Q / (4 uppi L R^2) 1 / sqrt(rho^2 / R^4 + z^2 / L^4),
   $
   and thus
   $
@@ -336,6 +336,85 @@ Of seeming peculiarity is the induced surface charge due to a body with sharp ed
 #solution[to @ex:electric-charged-conducting-disk][
   In order to contrive a solution via $E_"tot" ("int") = 0$ we may resort to an approximation of such a disk as a an oblate spheroid (an ellipsoid with two equivalent principal semi-axes of length $R$ and a lesser third). The result for a prolate spheroid was given in @ex:electric-charged-conducting-prolate-spheroid. The extensibility of the result will transpire to be valid for oblates as well.
   #proof[of the validity of @ex:electric-charged-conducting-prolate-spheroid to $b < R$][
-    The line potential computed in @ex:electric-charged-conducting-prolate-spheroid may be considered
+    Let $c = sqrt(R^2 - b^2) > 0$. To obtain the oblate potential, we shall continue the line charge potential in @ex:electric-charged-conducting-prolate-spheroid from real values of $w = L$ to imaginary values $w = ii c$. At a fixed spatial point $(rho, z)$, put
+    $
+      r_+ (w) = sqrt((z + w)^2 + rho^2), wide r_- (w) = sqrt((z - w)^2 + rho^2), \
+      u(w) = 1/2 (r_+ (w) + r_- (w)),
+    $
+    whereby the continued expression is
+    $
+      phi(rho, z; w) = (Q \/ 2 w) / (4 uppi epsilon_0) [Log [u(w) + w] - Log [u(w) - w]],
+    $
+    wherein the square roots and logarithms are taken on their principal branches (with cuts on $RR_(<= 0)$). For $w = ii c$, the two square roots given for $r_+$ and $r_-$ are conjugates. Writing $u = u(ii c) > 0$, we have
+    $
+      phi(rho, z; ii c) & = Q / (4 uppi epsilon_0 c) 1 / (2 ii) [Log (1 + ii c / u) - Log (1 - ii c / u)] \
+                        & = Q / (4 uppi epsilon_0 c) op("Arctan") (c / u).
+    $ <eq:electric-charged-conducting-oblate-spheroid-arctan>
+    To determine the surfaces of constant $u$, write $sqrt((z + ii c)^2 + rho^2) = u + ii v$ and match the real and imaginary parts upon squaring. This gives
+    $
+      2 u v = 2 z c ==> v = (z c) / u, \
+      rho^2 + z^2 - c^2 = u^2 - (z^2 c^2) / u^2,
+    $
+    $
+      z^2 / u^2 + rho^2 / (u^2 + c^2) = 1.
+    $ <eq:electric-charged-conducting-oblate-spheroid-surface-intermediate>
+    Thus $u = b$ gives the surface
+    $
+      z^2 / b^2 + rho^2 / (b^2 + c^2) = z^2 / b^2 + rho^2 / R^2 = 1,
+    $
+    which is the oblate spheroid of equatorial radius $R$ and polar radius $b$, the surface whereof shall we denote by $S$.
+
+    It remains to verify that $phi$ is spatially harmonic in the exterior ($u > b$). Rather simply can one show, from the well-definedness of the principal branch square roots, that $r_+, r_-, u$, and consequently $phi$ are holomorphic in $w$ in a neighborhood of $ii [0, c]$.
+
+    Moreover,
+    $
+      grad phi = Q / (8 uppi epsilon_0 w) (1 / (u + w) - 1 / (u - w)) grad u = -Q / (4 uppi epsilon_0) (grad u) / (u^2 - w^2),\
+      laplacian phi = -Q / (4 uppi epsilon_0) [(laplacian u) / (u^2 - w^2) - (2 u grad u dot grad u) / (u^2 - w^2)^2]
+    $
+    and
+    $
+      pdv(u, rho) = rho/2 (1 / r_+ + 1 / r_-), wide pdv(u, z) = 1/2 ((z + w) / r_+ + (z - w) / r_-),\
+      grad u dot grad u = (pdv(u, rho))^2 + (pdv(u, z))^2 "is holomorphic", \
+      laplacian u = 1/2 (laplacian r_+ + laplacian r_-) = 1 / r_+ + 1 / r_- "is holomorphic".
+    $
+    Therefore, $laplacian phi$ is holomorphic on a neighborhood of $ii [0, c] union [0, delta]$, has an accumulation point if zeros at $0$, and thus vanishes everywhere by the identity theorem (cf. @slipperking2025complexanalysis).
+
+    Therefore, the term "equipotential" is appropriate to typify $S$ relative to $phi$. By the same harmonic uniqueness argument as in @ex:electric-charged-conducting-prolate-spheroid, it is the potential of the superimposed oblate conductor carrying charge $Q$. Such a conductor has the surface charge distribution
+    $
+      sigma(va(r)_S) = epsilon_0 evaluated(abs(dv(phi, u)) norm(grad u))_S.
+    $ <eq:electric-charged-conducting-oblate-spheroid-surface-chain>
+    Differentiating @eq:electric-charged-conducting-oblate-spheroid-surface-intermediate and subsequent $u = b$ with $b^2 + c^2 = R^2$ thence gives
+    $
+      (2 z dz) / (u^2) - (2 z^2 dif u) / u^3 + (2 rho dif rho) / (u^2 + c^2) - (2 u rho^2 dif u) / (u^2 + c^2)^2 = 0,\
+      b ((z^2) / b^4 + (rho^2) / R^4) dif u = (rho dif rho) / R^2 + (z dz) / (b^2)
+    $
+    where the differentials are confined to the surface. Division by the coefficient of $dif u$ then gives
+    $
+      dif u & = rho / (R^2 b ((z^2) / b^4 + (rho^2) / R^4)) dif rho + z / (b^2 b ((z^2) / b^4 + (rho^2) / R^4)) dz \
+            & = pdv(u, rho) dif rho + pdv(u, z) dz.
+    $
+    Therefore,
+    $
+      evaluated(norm(grad u))_S = sqrt((pdv(u, rho))^2 + (pdv(u, z))^2) = sqrt(rho^2 / R^4 + z^2 / b^4) / (b(z^2 / b^4 + rho^2 / R^4)) = 1 / (b sqrt(rho^2 / R^4 + z^2 / b^4))
+    $
+    and @eq:electric-charged-conducting-oblate-spheroid-arctan gives
+    $ evaluated(dv(phi, u))_S = -Q / (4 uppi epsilon_0 (b^2 + c^2)) = -Q / (4 uppi epsilon_0 R^2). $
+    Hence @eq:electric-charged-conducting-oblate-spheroid-surface-chain gives at present
+    $
+      sigma(va(r)_S) = epsilon_0 evaluated(abs(dv(phi, u)) norm(grad u))_S = Q / (4 uppi R^2 b sqrt(rho^2 / R^4 + z^2 / b^4)),
+    $
+    as required.
   ]
+  Rewriting to obtain $z$-independence,
+  $
+    sigma(va(r)_S) = Q / (4 uppi R^2 b sqrt(rho^2 / R^4 + 1 / b^2 (1 - rho^2 / R^2))),
+  $
+  whereby letting $b -> 0^+$ thence gives
+  $
+    sigma(va(r)_S) = Q / (4 uppi R sqrt(R^2 - rho^2)).
+  $
+  The two sheets of the spheroid then coalesce into one, giving
+  $
+    sigma_"disk" (va(r)_S) = Q / (2 uppi R sqrt(R^2 - rho^2)).
+  $
 ]
