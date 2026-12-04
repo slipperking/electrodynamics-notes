@@ -364,20 +364,38 @@ Of seeming peculiarity is the induced surface charge due to a body with sharp ed
     $
     which is the oblate spheroid of equatorial radius $R$ and polar radius $b$, the surface whereof shall we denote by $S$.
 
-    It remains to verify that $phi$ is spatially harmonic in the exterior ($u > b$). Rather simply can one show, from the well-definedness of the principal branch square roots, that $r_+, r_-, u$, and consequently $phi$ are holomorphic in $w$ in a neighborhood of $ii [0, c]$.
+    Fix a point $(rho, z)$ exterior to $S$. Along the segment $w in ii [0, c]$, the square-root arguments are
+    $
+      rho^2 + (z plus.minus w)^2 = rho^2 + z^2 - (Im w)^2 plus.minus 2 ii z Im w.
+    $
+    At $w = 0$ both arguments $r_plus.minus^2$ are positive. At any other $w$ on the segment, an argument could be $RR_(<= 0)$ only if $z = 0$ and $rho <= Im w <= c$. Such a point lies inside $S$, since $c < R$. Thus both principal square roots are defined along the segment and, by continuity, on an open neighborhood thereof. Along $ii [0, c]$ are the roots conjugates of one onother with positive real part, whence $u(w) > 0$ and consequently $Re[u(w) + w] = Re[u(w) - w] > 0$.
 
-    Moreover,
+    The segment is compact, so by continuity may we choose $delta > 0$ sufficiently small that both square-root arguments $r_plus.minus^2$ and both logarithm arguments $u(w) plus.minus w$ avoid their cuts throughout the open, convex domain
+    $
+      D = {w in CC : op("dist")(w, ii [0, c]) < delta}.
+    $
+    Here $delta$ may depend on the chosen exterior point. The domain $D$ contains the endpoint $ii c$ and also the real interval $(-delta, delta)$ through the origin. At $w = 0$ the logarithms
+    $
+      Log [u(w) + w] quad"and" quad Log [u(w) - w]
+    $
+    agree, so l'Hôpital's rule gives
+    $
+      phi(rho, z, ii 0^+) = Q / (8 uppi epsilon_0) lim_w (Log [u(w) + w] - Log [u(w) - w]) / w = Q / (4 uppi epsilon_0) 1 / (u(0)).
+    $
+    It remains to show the spatial harmonicity of $phi$, in consideration whereof do we hold $w$ fixed. This gives
     $
       grad phi = Q / (8 uppi epsilon_0 w) (1 / (u + w) - 1 / (u - w)) grad u = -Q / (4 uppi epsilon_0) (grad u) / (u^2 - w^2),\
       laplacian phi = -Q / (4 uppi epsilon_0) [(laplacian u) / (u^2 - w^2) - (2 u grad u dot grad u) / (u^2 - w^2)^2]
     $
-    and
+    wherein, for $rho > 0$,
     $
       pdv(u, rho) = rho/2 (1 / r_+ + 1 / r_-), wide pdv(u, z) = 1/2 ((z + w) / r_+ + (z - w) / r_-),\
-      grad u dot grad u = (pdv(u, rho))^2 + (pdv(u, z))^2 "is holomorphic", \
-      laplacian u = 1/2 (laplacian r_+ + laplacian r_-) = 1 / r_+ + 1 / r_- "is holomorphic".
+      grad u dot grad u = (pdv(u, rho))^2 + (pdv(u, z))^2, \
+      laplacian u = 1/2 (laplacian r_+ + laplacian r_-) = 1 / r_+ + 1 / r_-.
     $
-    Therefore, $laplacian phi$ is holomorphic on a neighborhood of $ii [0, c] union [0, delta]$, has an accumulation point if zeros at $0$, and thus vanishes everywhere by the identity theorem (cf. @slipperking2025complexanalysis).
+    With $(rho, z)$ now fixed, the obtained expression for $laplacian phi$ comprises only only sums, products, and quotients of holomorphic functions of $w$, the latter whereof consists of denominators with powers of $r_+(w)$, $r_-(w)$, and $u^2 - w^2 = (u + w)(u - w)$, all whereof vanish not within $D$. In particular the original factor $1 / w$ has been canceled to a removable singularity. Thence can it be averred that $laplacian phi$ is holomorphic.
+
+    For every sufficiently small positive real $w in (-delta, delta)$, the expression for $phi$ is the potential of the line segment from $-w$ to $w$, and the chosen point lies off that segment. Hence $laplacian phi(rho, z; w) = 0$ on a real interval with accumulation points at $0 in D$. The identity theorem (cf. @slipperking2025complexanalysis) gives $laplacian phi(rho, z; ii c) = 0$, since $D$ is connected and contains $ii c$.
 
     Therefore, the term "equipotential" is appropriate to typify $S$ relative to $phi$. By the same harmonic uniqueness argument as in @ex:electric-charged-conducting-prolate-spheroid, it is the potential of the superimposed oblate conductor carrying charge $Q$. Such a conductor has the surface charge distribution
     $
@@ -388,7 +406,7 @@ Of seeming peculiarity is the induced surface charge due to a body with sharp ed
       (2 z dz) / (u^2) - (2 z^2 dif u) / u^3 + (2 rho dif rho) / (u^2 + c^2) - (2 u rho^2 dif u) / (u^2 + c^2)^2 = 0,\
       b ((z^2) / b^4 + (rho^2) / R^4) dif u = (rho dif rho) / R^2 + (z dz) / (b^2)
     $
-    where the differentials are confined to the surface. Division by the coefficient of $dif u$ then gives
+    where the coefficients in the second line are evaluated on the surface. The displacement may point in any direction, so that $dif rho$ and $dz$ may be varied independently. Division by the coefficient of $dif u$ then gives
     $
       dif u & = rho / (R^2 b ((z^2) / b^4 + (rho^2) / R^4)) dif rho + z / (b^2 b ((z^2) / b^4 + (rho^2) / R^4)) dz \
             & = pdv(u, rho) dif rho + pdv(u, z) dz.
@@ -415,6 +433,6 @@ Of seeming peculiarity is the induced surface charge due to a body with sharp ed
   $
   The two sheets of the spheroid then coalesce into one, giving
   $
-    sigma_"disk" (va(r)_S) = Q / (2 uppi R sqrt(R^2 - rho^2)).
+    sigma_"disk" (va(r)_S) = Q / (2 uppi R sqrt(R^2 - rho^2)). qedhere
   $
 ]
