@@ -431,8 +431,17 @@ Of seeming peculiarity is the induced surface charge due to a body with sharp ed
   $
     sigma(va(r)_S) = Q / (4 uppi R sqrt(R^2 - rho^2)).
   $
-  The two sheets of the spheroid then coalesce into one, giving
+  The two sheets of the spheroid then coalesce into one, giving the surface charge density distribution of such a conducting disk to be
   $
     sigma_"disk" (va(r)_S) = Q / (2 uppi R sqrt(R^2 - rho^2)). qedhere
   $
 ]
+A common practical application of conductors is the utilization thereof in order to screen and shield a sample from the effects of external electric fields. This is of great importance in experimentation in the elimination of noisy external variables. Conductors greatly reduce the effects of external fields, and ideally eliminate them.
+
+The way whereby this is achieved can be intuitively grasped by recalling that within the interior of any conducting body, $E = 0$. We do mention a fundamental distinction, however: the containment of a sample must be done so within space and not the material of the conductor, and therefore it is imperative to consider such bodies comprising neutral cavities of vacuum space. It shall transpire, as we shall demonstrate, that $E = 0$ will continue to hold therein.
+
+On the boundary $S_"cav"$ of such a cavity $V_"cav"$, the potential is constant, whereby the charge-free interior gives rise to a potential
+$
+  laplacian phi(va(r) in V_"cav") = 0, quad phi(va(r)_S in S_"cav") = c,
+$
+wherein $c$ is some arbitrary constant. Thus the Maximum Principle (@thm:maximum-principle) implies that $phi equiv c$ throughout $V_"cav"$, implying $E = 0$ therein.
