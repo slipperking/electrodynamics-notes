@@ -33,7 +33,7 @@ The inside quantity is given by:
   $
     vaa(T) = T_(i j) vu(e)_i times.o vu(e)_j & =
     #($x$, $y$, $z$).map(i => ($x$, $y$, $z$).map(j => $T_(#i#j) vu(#i) times.o vu(#j)$).join($+$)).join($\ &quad "" +$) \
-    &= epsilon_0 (va(E) times.o va(E) - E^2 / 2 va(e)_i times.o va(e)_i),
+    &= epsilon_0 (va(E) times.o va(E) - E^2 / 2 vu(e)_i times.o vu(e)_i),
   $
   wherein the last equality is its decomposition into dyads.
 ]
