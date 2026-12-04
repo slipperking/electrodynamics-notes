@@ -440,8 +440,34 @@ A common practical application of conductors is the utilization thereof in order
 
 The way whereby this is achieved can be intuitively grasped by recalling that within the interior of any conducting body, $E = 0$. We do mention a fundamental distinction, however: the containment of a sample must be done so within space and not the material of the conductor, and therefore it is imperative to consider such bodies comprising neutral cavities of vacuum space. It shall transpire, as we shall demonstrate, that $E = 0$ will continue to hold therein.
 
-On the boundary $S_"cav"$ of such a cavity $V_"cav"$, the potential is constant, whereby the charge-free interior gives rise to a potential
+On the boundary $S_"cav"$ of such a cavity $V_"cav"$ is the potential constant, whereby the charge-free interior gives rise to a potential
 $
-  laplacian phi(va(r) in V_"cav") = 0, quad phi(va(r)_S in S_"cav") = c,
+  laplacian phi(va(r) in V_"cav") = 0, quad phi(va(r)_S in S_"cav") = phi_0,
 $
-wherein $c$ is some arbitrary constant. Thus the Maximum Principle (@thm:maximum-principle) implies that $phi equiv c$ throughout $V_"cav"$, implying $E = 0$ therein.
+wherein $c$ is some arbitrary constant. Thus the Maximum Principle (@thm:maximum-principle) implies that $phi equiv c$ throughout $V_"cav"$, implying $E = 0$ therein. The matching conditions
+$
+  Delta va(E) = sigma / epsilon_0 vu(n)
+$
+imply $sigma = 0$---no charge accumulates at the boundary of a cavity.
+
+It is of our present intention to examine the induced effects whensoever an electric body $rho$ is placed within said cavity.
+
+It does transpire that such an introduction of charge will induce changes in the surface charge distributions. In consideration hereof, shall we examine the changes induced in the conductor's outer boundary, in the enclosing cavity boundary, and lastly, in the boundaries of neighboring cavities.
+
+Considering a closed surface $S_0$ within the conducting matter enclosing the cavity region, we observe from $E = 0$ that
+$
+  0 = integral.surf_S_0 va(E) dot dif va(S) = integral.triple rho dif^3 r + integral.surf_S_"cav" sigma_"cav" dif S.
+$
+
+It does transpire that in such an event the cavity continues to be shielded from the exterior effects; by Poisson's Equation (@eq:poisson) in the body we observe
+$
+  laplacian phi(va(r) in V_"cav") = -rho / epsilon_0, wide phi(va(r)_S in S_"cav") = phi_0,
+$
+whence a change in the external field induces a change in the conducting body. The left equation remains true from Poisson's equation, whilst the the right equation remains true in spirit but with a modified constant $phi_0$. Thus
+$
+  laplacian Delta phi("int") = 0, wide Delta phi("boundary") = Delta phi_0.
+$
+The Maximum Principle once more implies $Delta phi("int") = Delta phi_0$ throughout, whence $Delta va(E)("int") = 0$, which is to say changes in the external electric field induce none in the conducting body.
+
+This is not to say that the exterior is shielded from the interior, however! This follows consequentially from Gauss' Law; the conductor rearranges itself insomuch that $E_"int" = 0$, so the electric field, by the matching conditions, continue to be
+$$
