@@ -9,7 +9,7 @@ $
   Q = epsilon_0 integral.triple_Omega div va(E) dif^3 r = -V epsilon_0 integral.surf_S grad tilde(phi)("ext") dot dif va(S).
 $
 
-The quantity on the right can be essentially understood to be purely geometric---indeed, with the normalization of $phi$, the surface integral is solely in area units and is made independent of the total charge $Q$ and the equipotential constant. Thus we define
+The quantity on the right can be essentially understood to be purely geometric---indeed, with the normalization of $phi$, the surface integral is solely in length units and is made independent of the total charge $Q$ and the equipotential constant. Thus we define
 #definition[Self-Capacitance][
   For a perfect conductor in isolation, its _self-capacitance_ is defined by
   $
@@ -19,5 +19,9 @@ The quantity on the right can be essentially understood to be purely geometric--
 ]
 The potential of a conducting sphere of radius $R$ in the exterior was given to be
 $
-  phi(r) =
+  phi(r) = Q / (4 uppi epsilon_0 r),
+$
+whence
+$
+  C_"sphere" = 4 uppi epsilon_0 R.
 $
