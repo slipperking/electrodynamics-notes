@@ -23,5 +23,9 @@ $
 $
 whence
 $
-  C_"sphere" = 4 uppi epsilon_0 R.
+  C_"sphere" = 4 uppi epsilon_0 R = epsilon_0 sqrt(4 uppi A),
+$
+where $A$ is the surface area of the sphere. The self-capacitance of an origin-centered conducting disk of radius $R$ is given in @ex:electric-charged-conducting-disk
+$
+  C_"disk" = Q / (Q \/ 8 epsilon_0 R) = 8 epsilon_0 R.
 $

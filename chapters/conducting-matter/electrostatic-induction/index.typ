@@ -331,7 +331,7 @@ Herein it transpires that the uniform line density distribution is already in el
 
 Of seeming peculiarity is the induced surface charge due to a body with sharp edge-like singularities. In particular, permit the consideration of the following:
 #example[
-  Consider a charged conducting flat disk of radius $R$ enclosing a total charge $Q > 0$, redistributed insofar as to be in electrostatic equilibrium. Determine the resulting surface charge density.
+  Consider a charged conducting flat disk of radius $R$ enclosing a total charge $Q > 0$, redistributed insofar as to be in electrostatic equilibrium. Determine the resulting surface charge density and conducting potential.
 ] <ex:electric-charged-conducting-disk>
 #solution[to @ex:electric-charged-conducting-disk][
   In order to contrive a solution via $E_"tot" ("int") = 0$ we may resort to an approximation of such a disk as a an oblate spheroid (an ellipsoid with two equivalent principal semi-axes of length $R$ and a lesser third). The result for a prolate spheroid was given in @ex:electric-charged-conducting-prolate-spheroid. The extensibility of the result will transpire to be valid for oblates as well.
@@ -421,7 +421,10 @@ Of seeming peculiarity is the induced surface charge due to a body with sharp ed
     $
       sigma(va(r)_S) = epsilon_0 evaluated(abs(dv(phi, u)) norm(grad u))_S = Q / (4 uppi R^2 b sqrt(rho^2 / R^4 + z^2 / b^4)),
     $
-    as required.
+    with the potential
+    $
+      phi(va(r)_S = rho vu(rho) + z vu(z)) = Q / (4 uppi epsilon_0 sqrt(R^2 - b^2)) arctan(sqrt(R^2 / b^2 - 1)). qedhere
+    $
   ]
   Rewriting to obtain $z$-independence,
   $
@@ -433,7 +436,11 @@ Of seeming peculiarity is the induced surface charge due to a body with sharp ed
   $
   The two sheets of the spheroid then coalesce into one, giving the surface charge density distribution of such a conducting disk to be
   $
-    sigma_"disk" (va(r)_S) = Q / (2 uppi R sqrt(R^2 - rho^2)). qedhere
+    sigma_"disk" (va(r)_S) = Q / (2 uppi R sqrt(R^2 - r_S^2)),
+  $
+  and similarly,
+  $
+    phi(va(r)_S) = lim_(b -> 0^+) Q / (4 uppi epsilon_0 sqrt(R^2 - b^2)) arctan(sqrt(R^2 / b^2 - 1)) = lim_(b -> 0^+) Q / (8 epsilon_0 R). qedhere
   $
 ]
 A common practical application of conductors is the utilization thereof in order to screen and shield a sample from the effects of external electric fields. This is of great importance in experimentation in the elimination of noisy external variables. Conductors greatly reduce the effects of external fields, and ideally eliminate them.
