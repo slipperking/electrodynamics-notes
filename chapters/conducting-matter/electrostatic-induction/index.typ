@@ -107,9 +107,9 @@ $
 $
 It is imperative to understand that this model of charge separation and rearrangement is rather colloquial, and never does electrostatic induction in an actual metal involve large displacements of charges.
 
-All physical systems rearrange their charge distribution $rho$ in order to minimize their total energy $U_"tot"$, which we may assume comprises the electrostatic energy $U_"E"$ and the energy due to additional quantum mechanical processes. A perfect conductor introduces the implicit assumption that the latter contributes only negligibly to $U_"tot"$, except for their effect in defining and fixing the shape of the body. Therefore under these precursory conditions, the minimization of $U_"tot"$ is equivalent to the minimization of $U_"E"$. In consideration of the latter we have
+All physical systems rearrange their charge distribution $rho$ in order to minimize their total energy $U_"tot"$, which we may assume comprises the electrostatic energy $U_"E"$ and the energy due to additional quantum mechanical processes. A perfect (isolated) conductor introduces the implicit assumption that the latter contributes only negligibly to $U_"tot"$, except for their effect in defining and fixing the shape of the body. Therefore under these precursory conditions, the minimization of $U_"tot"$ is equivalent to the minimization of $U_"E"$. In consideration of the latter we have
 #theorem[Thomson's Theorem][
-  The total electrostatic energy $U_"E"$ of a perfectly conducting body (in the presence of a fixed external electric field $-grad phi_"ext"$) of fixed shape and total charge $Q$ is minimized when $Q$ is distributed throughout $V$ in a way rendering $phi$ constant within the interior.
+  The total electrostatic energy $U_"E"$ of a perfectly conducting body (in the presence of a fixed external electric field $-grad phi_"ext"$) of fixed shape and fixed total charge $Q$ is minimized when $Q$ is distributed throughout $V$ in a way rendering $phi$ constant within the interior.
 ] <thm:thomsons-theorem-electrostatics>
 #proof[
   #let fncdv = $fdv(, rho(va(r)))$
@@ -452,22 +452,51 @@ imply $sigma = 0$---no charge accumulates at the boundary of a cavity.
 
 It is of our present intention to examine the induced effects whensoever an electric body $rho$ is placed within said cavity.
 
-It does transpire that such an introduction of charge will induce changes in the surface charge distributions. In consideration hereof, shall we examine the changes induced in the conductor's outer boundary, in the enclosing cavity boundary, and lastly, in the boundaries of neighboring cavities.
+It transpires that such an introduction of charge will induce changes in the surface charge distributions. In consideration hereof, shall we examine the changes induced in the enclosing cavity boundary and in the conductor's outer boundary.
 
 Considering a closed surface $S_0$ within the conducting matter enclosing the cavity region, we observe from $E = 0$ that
 $
-  0 = integral.surf_S_0 va(E) dot dif va(S) = integral.triple rho dif^3 r + integral.surf_S_"cav" sigma_"cav" dif S.
+  0 = epsilon_0 integral.surf_S_0 va(E) dot dif va(S) = integral.triple rho dif^3 r + integral.surf_S_"cav" sigma_"cav" dif S.
 $
+(The boundary of the cavity will gain a surface charge density totalling to $-rho$.)
 
-It does transpire that in such an event the cavity continues to be shielded from the exterior effects; by Poisson's Equation (@eq:poisson) in the body we observe
+It does transpire that in such an event the cavity continues to be shielded from the exterior effects; by Poisson's Equation (@eq:poisson) we observe
 $
   laplacian phi(va(r) in V_"cav") = -rho / epsilon_0, wide phi(va(r)_S in S_"cav") = phi_0,
 $
-whence a change in the external field induces a change in the conducting body. The left equation remains true from Poisson's equation, whilst the the right equation remains true in spirit but with a modified constant $phi_0$. Thus
+whence a change in the external field induces a change $delta phi$. Applying $delta$ then gives
 $
-  laplacian Delta phi("int") = 0, wide Delta phi("boundary") = Delta phi_0.
+  delta laplacian phi(va(r) in V_"cav") = 0, wide delta phi(va(r)_S in S_"cav") = delta phi_0.
 $
-The Maximum Principle once more implies $Delta phi("int") = Delta phi_0$ throughout, whence $Delta va(E)("int") = 0$, which is to say changes in the external electric field induce none in the conducting body.
+The Maximum Principle once more implies $delta phi(va(r) in V_"cav") = delta phi_0$ throughout, whence $delta va(E)(va(r) in V_"cav") = 0$, which is to say changes in the external electric field induce none in the conducting body cavity.
 
-This is not to say that the exterior is shielded from the interior, however! This follows consequentially from Gauss' Law; the conductor rearranges itself insomuch that $E_"int" = 0$, so the electric field, by the matching conditions, continue to be
-$$
+This is not to say that the exterior is shielded from the interior, however! Because a charge of $-integral rho$ accumulates on the cavity boundary, a charge of $Q_"enc. cond." + integral rho$ must accumulate on the outer boundary. Thus changes in $integral rho$ give rise to those in the outer conductor boundary.
+
+(We further aver that the outer charge distribution itself depends not on the distribution $rho$ but on $integral rho$, or the total charge in the cavity, which we shall now substantiate.)
+
+Assume a variation $delta rho$ supported in $V_"cav"$ is applied such that $integral_V_"cav" delta rho = 0$, and assume such a variation induces a change $delta phi$ in the total potential and induces a change $delta sigma(va(r) in S_"outer")$, whereby the previous argument engenders that
+$
+  0 &= delta(Q_"enc. cond." + integral rho) = integral.surf_S_"outer" delta sigma dif S \
+  &= lim_(epsilon -> 0^+) integral.triple_(epsilon-"neighb. of" S_"outer") epsilon_0 div delta va(E) dif^3 r = -integral.surf_S_"outer" epsilon_0 grad delta phi dot dif va(S),
+$ <eq:electrostatic-induction-cavity-charge-induced-external-distribution-gauss>
+wherein we have used Poisson's equation (@eq:poisson). By Green's first identity (@sec:fundamental-theorems-of-calculus),
+$
+  integral.triple_(jexterior S_"outer") (delta phi laplacian delta phi + norm(grad delta phi)^2) dif^3 r = [lim_(R -> oo) integral.surf_(r = R) - integral.surf_S_"outer"] delta phi grad delta phi dot dif va(S),
+$
+$
+  integral.triple_(jexterior S_"outer") norm(grad delta phi)^2 dif^3 r &= [lim_(R -> oo) integral.surf_(r = R) - integral.surf_S_"outer"] delta phi grad delta phi dot dif va(S) \
+  &quad"" - integral.triple_(jexterior S_"outer") delta phi laplacian delta phi dif^3 r.
+$ <eq:electrostatic-induction-cavity-charge-induced-external-distribution-intermediate>
+If $rho_"ext"$ purveys the external field insomuch that $delta rho_"ext" = 0$, then it necessarily follows that
+$
+  laplacian delta phi ("ext") = - (delta rho_"ext") / epsilon_0 = 0,
+$
+whence the final term in @eq:electrostatic-induction-cavity-charge-induced-external-distribution-intermediate vanishes. The limiting surface integral is made to vanish by assumed rapid decay conditions, whereby we are left with
+$
+  integral.triple_(jexterior S_"outer") norm(grad delta phi)^2 = -integral.surf_S_"outer" delta phi grad delta phi dot dif va(S).
+$
+Since $S_"outer"$ is an equipotential with $phi_0$, we have
+$
+  integral.triple_(jexterior S_"outer") norm(grad delta phi)^2 = -delta phi_0 integral.surf_S_"outer" grad delta phi dot dif va(S) = 0
+$
+by @eq:electrostatic-induction-cavity-charge-induced-external-distribution-gauss. It follows that $grad delta phi$ vanishes throughout the exterior, implying $delta phi$ is constant. At infinity, this quantity is $0$, so $delta phi$ itself is made to vanish throughout $jexterior S_"outer"$. Thus the value of $phi$ is independent from the distribution of $rho$, whereby the boundary conditions likewise give an independent surface distribution $sigma$.
