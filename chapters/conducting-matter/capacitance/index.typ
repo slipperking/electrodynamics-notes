@@ -211,7 +211,7 @@ This is to say $vb(C)$ is symmetric.
     phi_n = Q / C sinh[(op("arcosh") C_0 / (2 C)) (N + 1 - n)] / sinh[(op("arcosh") C_0 / (2 C)) (N + 2)]. qedhere
   $
 ]
-The double root case $C_0 / C = plus.minus 2$ may be resolved by taking limits. When $(C_0) / (2 C) < 1$ we proceed to their logarithmic formulation whence they are supplanted by their trigonometric forms.
+The double root case $C_0 / C = plus.minus 2$ may be resolved by taking limits. When $(C_0) / (2 C) < 1$ we proceed to their logarithmic formulation whence the hyperbolic functions are supplanted by their trigonometric forms.
 
 In the case wherein $C << C_0$ or when $omega >> 1$,
 $
