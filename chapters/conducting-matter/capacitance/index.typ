@@ -73,7 +73,7 @@ wherein
     C_(i j) = pdv(Q_i, phi_j).
   $
 ]
-The differential formulation of the _coefficients of capacitance_ is obtainable by differentiating @eq:capacitance-matrix-relation-row with respect to $partial_j$ whilst holding other potentials fixed:
+The differential formulation of the _coefficients of capacitance_ is obtainable by differentiating @eq:capacitance-matrix-relation-row with respect to $phi_j$ whilst holding other potentials fixed:
 $
   pdv(Q_i, phi_j) = pdv(, phi_j) sum_(k = 1)^N C_(i k) phi_k = sum_(k = 1)^n C_(i k) delta_(j k) = C_(i j).
 $
