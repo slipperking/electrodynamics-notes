@@ -4,6 +4,8 @@
   children: {
     include "electrostatic-induction/index.typ"
     include "capacitance/index.typ"
+    include "two-conductor-capacitor/index.typ"
+    include "energy-and-force-of-a-system-of-conductors/index.typ"
   },
 )
 
