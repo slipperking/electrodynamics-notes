@@ -155,4 +155,71 @@ This is to say $vb(C)$ is symmetric.
     C_(i j) = cases(C_0&quad"if" i = j quad ("self")\,, -C&quad"if" abs(i - j) = 1 quad("adjacent")\,, 0 & quad "otherwise".)
   $
   The $N + 1$ conductors carry the charges $Q_n = Q delta_(0 n)$ (which is to say that all but conductor $0$ are neutral). Determine the potential $phi_n$ on the $n$-th conductor for every $n$.
+] <ex:capacitance-matrix-identical-conductors>
+#solution[to @ex:capacitance-matrix-identical-conductors][
+  The capacitance charge-potential relationship is
+  $
+    va(Q) = Q vu(e)_i delta_(0 i) = vb(C) va(phi) = C_(i j) phi_j vu(e)_i,
+  $
+  whereby for fixed $i$,
+  $
+    C_(i j) phi_j = Q delta_(0 i),
+  $
+  whence listing out the relation for individual values for $i$ gives
+  $
+    C_0 phi_0 - C phi_1 = Q,\
+    -C phi_0 + C_0 phi_1 - C phi_2 = 0,\
+    dots.v\
+    -C phi_(N - 2) + C_0 phi_(N - 1) - C phi_N = 0,\
+    -C phi_(N - 1) + C_0 phi_N = 0.
+  $
+  Rewriting these relations yields a recursion
+  $
+    phi_(n + 1) & = C_0 / C phi_n - phi_(n - 1) quad forall n != 0, N,#tag[$(dagger)$] \
+              0 & = C_0 / C phi_N - phi_(N - 1), #tag[$(dagger.double)$] \
+          phi_1 & = C_0 / C phi_0 - Q / C. #tag[$(dagger.triple)$]
+  $
+  The shift operator of a recursion has the eigenfunction $r^i$, thereby reducing the recursion in $(dagger)$ to the characteristic equation
+  $
+    r^2 - C_0 / C r + 1 = 0
+  $
+  with two roots $r_1,r_2$ (which we provisionally assume does not correspond to a double root, or $C_0 / C != plus.minus 2$) whence we have
+  $
+    phi_n = A r_1^n + B r_2^n.
+  $
+  Vieta's formulae imply $r_1 r_2 = 1$, whence for some $omega in CC$ do we have $r_1 = ee^omega$ or $r_2 = ee^(-omega)$. Fictitiously setting $phi_(N + 1) = 0$ (to unify $(dagger.double)$ with $(dagger)$), we obtain
+  $
+    0 = A r_1^(N + 1) + B r_2^(N + 1) ==> B = -A ee^(2 omega(N + 1)),
+  $
+  whence
+  $
+    phi_n &= A ee^(n omega) + B ee^(-n omega) = A ee^(omega(N + 1)) [ee^(-omega(N + 1)) ee^(n omega) - ee^(omega(N + 1)) ee^(-n omega)] \
+    &= 2 A ee^(omega(N + 1)) sinh[omega(n - N - 1)].
+  $
+  Fictitiously writing $phi_(-1) = Q / C$ to unify $(dagger.triple)$ with $(dagger)$, we obtain
+  $
+    phi_(-1) = -2 A ee^(omega(N + 1)) sinh[omega(N + 2)] = Q / C,\
+    A = -Q / (2 C) ee^(-omega(N + 1)) csch[omega(N + 2)],\
+    phi_n = Q / C sinh[omega(N + 1 - n)] / sinh[omega(N + 2)].
+  $
+  Vieta's once more gives
+  $
+    r_1 + r_2 = C_0 / C ==> ee^omega + ee^(-omega) = C_0 / C ==> omega = op("arcosh") C_0 / (2 C),
+  $
+  whence
+  $
+    phi_n = Q / C sinh[(op("arcosh") C_0 / (2 C)) (N + 1 - n)] / sinh[(op("arcosh") C_0 / (2 C)) (N + 2)]. qedhere
+  $
 ]
+The double root case $C_0 / C = plus.minus 2$ may be resolved by taking limits. When $(C_0) / (2 C) < 1$ we proceed to their logarithmic formulation whence they are supplanted by their trigonometric forms.
+
+In the case wherein $C << C_0$ or when $omega >> 1$,
+$
+  sinh(omega k) = ee^(omega k) / 2 (1 - ee^(-2 omega k)) = ee^(omega k) / 2 (1 + order(1)),\
+  C_0 / C = ee^omega (1 + ee^(-2 omega)) = ee^omega (1 + order(1)),
+$
+we have
+$
+  phi_n &= Q / C sinh[omega (N + 1 - n)] / sinh[omega (N + 2)] = Q / C (ee^(omega (N + 1 - n)) (1 + order(1))) / (ee^(omega (N + 2)) (1 + order(1))) \
+  &approx Q / (C ee^(omega(1 + n))) approx Q / C (C / C_0)^(1 + n) = Q / C_0 (C / C_0)^n.
+$
