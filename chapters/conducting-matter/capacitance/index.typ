@@ -103,3 +103,56 @@ $
   C_(m n) = C'_(n m) = C_(n m).
 $
 This is to say $vb(C)$ is symmetric.
+#todo[
+  Show negativity of off diagonal entries, nonnegativity of rows.
+]
+#example[
+  Consider two parallel infinite conducting planes separated by a distance $d > 0$, respectively defined by ${z = 0}$ and ${z = d}$. The two planes are grounded insofar as $phi_0 = 0 = phi_d$. A point charge $q$ is placed between the two planes, a distance $z_0$ from ${z = 0}$ and a distance $z_d = d - z_0$ from ${z = d}$. Determine the induced charges $Q_0$ and $Q_d$ on the planes from the electric potential due to the charge's presence.
+] <ex:induced-charge-on-infinite-grounded-planes>
+#solution[to @ex:induced-charge-on-infinite-grounded-planes][
+  Consider the point charge $q$ to be a perfectly conducting sphere of vanishing radius $epsilon -> 0^+$ containing a total charge $q$.
+
+  Describe the variables of the given situation to be unprimed, e.g. $rho_0, rho_d, phi_q$, all in electrostatic equilibrium.
+
+  We aim to contrive a secondary (primed) hypothetical situation of conductors in equilibrium whereby Green's Reciprocity Relation can be used via
+  $
+    integral.triple_(z = 0) rho_0 phi'_0 dif^3 r &+ integral.triple_(z = d) rho_d phi'_d dif^3 r + integral.triple_("ball at" q) rho_q phi'_q dif^3 r \
+    &= integral.triple_(z = 0) rho'_0 phi_0 dif^3 r + integral.triple_(z = d) rho'_d phi_d dif^3 r + integral.triple_("ball at" q) rho'_q phi_q dif^3 r
+  $
+  such that unknown quantities may be cancelled accordingly and that those desired may be isolated. Rewriting the above, using the observations of equipotential,
+  $
+    Q_0 phi'_0 + Q_d phi'_d + q phi'_q ("sphere") & = Q'_0 phi_0 + Q'_d phi_d + q' phi_q ("sphere") \
+                                                  & = q' phi_q ("sphere").
+  $
+  One situation may be considered wherein
+  $
+    phi'_0 = 0, quad phi'_d = V, quad q' = 0 ==> Q_d V + q phi'_q ("sphere") = 0.
+  $
+  Because of the horizontal translational invariance of the primed plates, the surface charge densities are uniform for each primed plane. @ex:electric-field-at-point-for-uniformly-charged-disk gives
+  $
+    va(E)'(z in (0, d)) = sigma / epsilon_0 cases(-vu(z)& quad"if" z < 0\,, 0 &quad "if" 0 < z < d\,, vu(z) & quad"if" z > d.)
+  $
+  Therefore the electric potential between the planes may be described by the affine function
+  $
+    phi'(z) = A z + B, wide phi'(0) = 0, wide phi'(d) = V, wide phi'(z) = (V z) / d,
+  $
+  whence
+  $
+    Q_d = -(q V z_0 \/ d) / V = -(q z_0) / d,
+  $
+  and similarly, through the choice of
+  $
+    phi''_0 = V, quad phi''_d = 0, quad q'' = 0 ==> Q''_0 V + q phi''_q ("sphere") = 0
+  $
+  can one obtain
+  $
+    Q_0 = -(q z_d) / d. qedhere
+  $
+]
+#example[
+  $N+1$ identical conductors labelled $n = 0, dots N$ are arranged in a straight line (insomuch that conductors $0$ and $N$ are at the ends of the arrangement) such that the capacitance matrix is given with
+  $
+    C_(i j) = cases(C_0&quad"if" i = j ("self")\,, -C&quad"if" abs(i - j) = 1 ("adjacent")\,, 0 & quad "otherwise".)
+  $
+  The $N + 1$ conductors carry the charges $Q_n = Q delta_(0 n)$ (which is to say that all but conductor $0$ are neutral). Determine the potential $phi_n$ on the $n$-th conductor for every $n$.
+]
