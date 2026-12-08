@@ -16,7 +16,7 @@ The quantity on the right can be essentially understood to be purely geometric--
     Q / V = -epsilon_0 integral.surf_S grad tilde(phi)("ext") dot dif va(S).
   $
   The SI unit for capacitance is the _farad_, equivalently given by $qty(1, "F") = qty(1, "C / V") = qty(1, "s^4 A^2 / m^2 / kg")$.
-]
+] <def:self-capacitance>
 The potential of a conducting sphere of radius $R$ in the exterior was given to be
 $
   phi(r) = Q / (4 uppi epsilon_0 r),
@@ -70,10 +70,36 @@ wherein
 #definition[Capacitance Matrix][
   For a system of $N$ conductors of specified charge $va(Q)$ and potential $va(phi)$, define the _capacitance matrix_ $vb(C)$ with
   $
-    C_(i j) = pdv(Q_i, phi_j).
+    C_(i j) = pdv(Q_i, phi_j),
   $
+  independent of $Q_i$ and ${phi_j}$ by electrostatic linearity.
 ]
 The differential formulation of the _coefficients of capacitance_ is obtainable by differentiating @eq:capacitance-matrix-relation-row with respect to $phi_j$ whilst holding other potentials fixed:
 $
-  pdv(Q_i, phi_j) = pdv(, phi_j) sum_(k = 1)^N C_(i k) phi_k = sum_(k = 1)^n C_(i k) delta_(j k) = C_(i j).
+  pdv(Q_i, phi_j) = pdv(, phi_j) sum_(k = 1)^N C_(i k) phi_k = sum_(k = 1)^N C_(i k) delta_(j k) = C_(i j).
 $
+The diagonal coefficients are known as the _coefficients of self-capacitance_, whilst those off-diagonal are known as the _coefficients of mutual capacitance_ (or _cross capacitance_). It is _imperative_ to understand that the coefficients $C_(i i)$ *are NOT* the same as the constant given in @def:self-capacitance. The latter considers a conductor in isolation, while the former considers additional grounded conductors which induce modifications to the electric potential.
+
+For two isolated and otherwise unrelated situations, considering respectively a charge distribution $rho$ with potential $phi$ and a second $rho'$ with potential $phi'$ (here the prime is used to distinguish two situations rather than differentiation), Green's Reciprocity Relation (@thm:greens-reciprocity-relation) entails
+$
+  V_"E" [rho; phi'] = V_"E" [rho'; phi].
+$
+Consider two situations (one unprimed and the other primed), each comprising $N$ conductors with charges $Q_i$ (and $Q'_i$) and potentials $phi_i$ (and $phi'_i$). We may contrive the two situations insofar as their conductors are identically arranged in shape and configuration (whereby $vb(C) = vb(C)'$).
+
+Thus
+$
+  V_"E" [rho; phi'] = sum_(i = 1)^N integral.triple_("cond"_i) rho phi'_i dif^3 r = sum_(i = 1)^N integral.triple_("cond"'_i) rho' phi_i dif^3 r = V_"E" [rho'; phi],
+$
+whence writing
+$
+  Q_i = sum_(j = 1)^N C_(i j) phi_j, wide Q'_i = sum_(j = 1)^N C'_(i j) phi'_j
+$
+one obtains
+$
+  sum_(i = 1)^N sum_(j = 1)^N C_(i j) phi'_i phi_j = sum_(i = 1)^N sum_(j = 1)^N C'_(i j) phi'_j phi_i = sum_(i = 1)^N sum_(j = 1)^N C'_(j i) phi'_i phi_j
+$
+by exchanging the indices $i$ and $j$. Fixing $m$, $n$, grounding conductors insofar as $phi'_(i != m) = 0$ and as $phi_(j != n) = 0$, and setting $phi'_m$ and $phi_n$ to the unit potential, we have
+$
+  C_(m n) = C'_(n m) = C_(n m).
+$
+This is to say $vb(C)$ is symmetric.

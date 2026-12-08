@@ -86,7 +86,7 @@ $
 $
 The term $U_"int"$ is the _interaction energy_ between the two distributions $V_"E" [rho_1, rho_2]$, which is precisely the potential energy between the two as defined in @eq:electrostatic-potential-energy-distribution.
 
-(Herethroughout have we used both $V_"E" [rho_dot, rho_dot]$ and $V_"E" [rho_dot; phi_dot]$ for similar meanings. The precise intent should be interpreted from context.)
+(Herethroughout have we used both $V_"E" [rho_dot, rho_dot]$ and $V_"E" [rho_dot; phi_dot]$ for similar meanings. The precise intent should be interpreted from context and the punctuation.)
 
 The previous relation entails that the given quantity does _not_ acquiesce to the superposition principle:
 $
