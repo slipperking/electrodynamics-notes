@@ -150,9 +150,9 @@ This is to say $vb(C)$ is symmetric.
   $
 ]
 #example[
-  $N+1$ identical conductors labelled $n = 0, dots N$ are arranged in a straight line (insomuch that conductors $0$ and $N$ are at the ends of the arrangement) such that the capacitance matrix is given with
+  $N+1$ identical conductors labelled $n = 0, dots, N$ are arranged in a straight line (insomuch that conductors $0$ and $N$ are at the ends of the arrangement) such that the capacitance matrix is given with
   $
-    C_(i j) = cases(C_0&quad"if" i = j ("self")\,, -C&quad"if" abs(i - j) = 1 ("adjacent")\,, 0 & quad "otherwise".)
+    C_(i j) = cases(C_0&quad"if" i = j quad ("self")\,, -C&quad"if" abs(i - j) = 1 quad("adjacent")\,, 0 & quad "otherwise".)
   $
   The $N + 1$ conductors carry the charges $Q_n = Q delta_(0 n)$ (which is to say that all but conductor $0$ are neutral). Determine the potential $phi_n$ on the $n$-th conductor for every $n$.
 ]
