@@ -68,7 +68,7 @@ We may define the vectors $va(phi) = phi_i vu(e)_i$ and $va(Q) = Q_i vu(e)_i$ in
 ]
 wherein
 #definition[Capacitance Matrix][
-  For a system of $N$ conductors of specified charge $va(Q)$ and potential $va(phi)$, define the _capacitance matrix_ $vb(C)$ with
+  For a system of $N$ conductors of specified charge $va(Q)$ and potential $va(phi)$, define the _capacitance matrix_ $vb(C)$ with entries
   $
     C_(i j) = pdv(Q_i, phi_j),
   $
