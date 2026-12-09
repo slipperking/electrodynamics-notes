@@ -42,9 +42,9 @@ from which we define a purely geometric constant to typify the capacitor, known 
   $
     C = Q / (Delta phi),
   $
-  where $Delta phi$ is the potential difference between the two capacitor plates.
+  where $Delta phi$ is the potential difference between the two capacitor conductors.
 ]
-The capacitance is dependent only on the geometric arrangement of the plates, as it can be written in terms of the capacitance matrix only:
+The capacitance is dependent only on the geometric arrangement of the conductors, as it can be written in terms of the capacitance matrix only:
 $
   C = Q / (Delta phi) = (C_(1 1) C_(2 2) - C_(1 2)^2) / (C_(2 2) + 2 C_(1 2) + C_(1 1)) = (det vb(C)) / (op("sum") vb(C))
 $ <eq:capacitor-capacitance-in-terms-of-matrix>
@@ -56,3 +56,14 @@ or whensoever the two conductors are sufficiently weakly coupled so that their i
 $
   C approx (C_(11) C_(22)) / (C_11 + C_(22)) = 1 / (1 / C_(22) + 1 / C_(11)) ==> 1 / C approx 1 / C_(22) + 1 / C_(11).
 $
+When the mutual capacitance is negligible, then the self-capacitance coefficients $C_(i i)$ reduce precisely to the self-capacitances in isolation given in @sec:capacitance.
+
+For a surface $S$ enclosing the conductor of positive charge, the general capacitance of a two-conductor capacitor is given by
+$
+  C = Q / (phi_1 - phi_2) = (epsilon_0 integral.surf_S va(E) dot dif va(S)) / (integral_("cond." 1)^("cond." 2) va(E) dot dif va(ell)).
+$
+Perhaps the most ubiquitous example of a two-conductor capacitor is the capacitor formed by two flat parallel plates of area $A$ separated by a distance $d$.
+
+
+
+Earth's self-capacitance is estimated (by @eq:self-capacitance-of-a-sphere) to be approximately $qty("710", "uF")$. Yet humans are able to create ultracapacitors with capacitances up to some $qty("12000", "F")$. The two describe somewhat different quantities but does shines light on the importance of the mutual capacity contribution.
