@@ -1,6 +1,6 @@
 #import "/lib.typ": *
 #show: docs-subchapter.with(
-  ..dargs("The Energy of a System of Conductors"),
+  ..dargs("The Energy and Force of a System of Conductors"),
 )
 It is rather straightforward to calculate the total electrostatic energy of a collection of $N$ conductors due to the equipotential condition. In particular,
 $
@@ -20,4 +20,12 @@ $
 wherein $C$ is the capacitance. The expression $1 / 2 C (Delta phi)^2$ proves that $C$ must be a nonnegative quantity. The energy of a single conductor in isolation with self-capacitance $C$ is similarly
 $
   U_"E" ["conductor"] = 1/2 Q phi = 1/2 C phi^2 = Q^2 / (2C).
+$
+It has been previously determined the force experienced by a surface charge distribution due to an electric field in @sec:boundary-conditions, to be (where the variables have been renamed to better suit our present purposes)
+$
+  va(f) = sigma / 2 (va(E)_"in" + va(E)_"out")
+$
+at a point within the surface. Due to its equilibrium state, we must have $va(E)_"in" = 0$. The total force exerted on the conductor, as experienced at its center of mass, is given by
+$
+  va(F) = integral.surf va(f) dif S = 1/2 integral.surf sigma va(E)_"out" dif S = 1/(2 epsilon_0) integral.surf sigma^2 dif va(S).
 $

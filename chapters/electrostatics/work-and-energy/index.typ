@@ -87,7 +87,7 @@ $
 wherein the integral transpires precisely to be the Coulomb force, giving
 #theorem[
   $
-    va(F) = -grad_va(s) V_"E" = integral.triple rho_2(va(r)) va(E)_1(va(r)) d^3 r.
+    va(F) = -pdv(V_"E", va(s)) = integral.triple rho_2(va(r)) va(E)_1(va(r)) d^3 r.
   $ <eq:electric-force-bodies-virtual-gradient>
 ] <thm:electric-force-bodies-virtual-gradient>
 The gradient is with respect to a rigid shift in the body of distribution $rho_2$ subject to the source field. Thence, if tasked to find the Coulomb force in @ex:greens-reciprocity-relation with
@@ -96,6 +96,6 @@ $
 $
 first aligning our disposition to reference the force experienced by $rho_2$ subject to the field $-grad phi_1$, we have
 $
-  va(F)_(1 "on" 2) = -grad_va(r)_2 V_"E" = 1 / (4 uppi epsilon_0) (Q_1 Q_2) / norm(va(r)_2 - va(r)_1)^3 (va(r)_2 - va(r)_1).
+  va(F)_(1 "on" 2) = -pdv(V_"E", va(r)_2) = 1 / (4 uppi epsilon_0) (Q_1 Q_2) / norm(va(r)_2 - va(r)_1)^3 (va(r)_2 - va(r)_1).
 $
 by virtue of fact that a change in $va(r)_2$ entails a rigid shift of the body of $rho_2$.
