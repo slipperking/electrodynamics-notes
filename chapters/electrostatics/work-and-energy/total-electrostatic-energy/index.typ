@@ -76,7 +76,7 @@ Assuming this compact support condition upon $rho$, #todo(block: false)[Vanish o
 ] <def:electrostatic-field-energy>
 In this formulation, the quantity $U_"E"$ is dependent on the electric field and not explicitly on $rho$. For this very reason $U_"E"$ has also been given the name "electric field energy." In the field of general relativity, it becomes incumbent to consider $U_"E"$ as a part of the field, with a volume energy density $epsilon_0 / 2 E^2$. It will transpire that defining an energy density as such is valid, although one must exercise caution before formulating such generalizations, for otherwise one might state this quantity to be instead $1/2 rho phi$.
 
-@eq:electrostatic-field-energy gives $U_E$ to be a positive-definite quantity. Observe the potential energy of a system of two negative point charges is negative, whensoever computed by @eq:total-electrostatic-energy-integral-discrete! (This once again shows that point charges must be considered with caution.)
+@eq:electrostatic-field-energy gives $U_"E"$ to be a positive-definite quantity. Observe the potential energy of a system of two negative point charges is negative, whensoever computed by @eq:total-electrostatic-energy-integral-discrete! (This once again shows that point charges must be considered with caution.)
 
 The total field energy can also be determined as the sum of _self_ and _interaction_ energies of any two constituent bodies, which constitutes the preceding developments of this section. For instance, consider a continuous volume charge distribution $rho$, separated into two bodies $rho = rho_1 + rho_2$, whence
 $
