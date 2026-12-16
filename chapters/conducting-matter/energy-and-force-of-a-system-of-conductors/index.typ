@@ -78,10 +78,12 @@ It is therefore possible to write reciprocally
 $
   Q_k = (pdv(U_"E", phi_k))_(va(phi)', vb(r)) wide "and" wide va(F)_k = (pdv(U_"E", va(r)_k))_(va(phi), vb(r)').
 $ <eq:potential-and-force-of-system-of-conductors-potentials-held-constant>
+The force expression may seem rather antithetical to the general averment $va(F) = -grad U$. The reason behind the lack of additional signage is later explained.
+
 The two situations, in combination with @eq:total-electrostatic-energy-of-a-system-of-conductors-alternates, give
 $
   va(F)_k = 1/2 sum_(i = 1)^N sum_(j = 1)^N Q_i Q_j (pdv(P_(i j), va(r)_k))_(va(Q), vb(r)') = 1/2 sum_(i = 1)^N sum_(j = 1)^N phi_i phi_j (pdv(C_(i j), va(r)_k))_(va(phi), vb(r)').
-$
+$ <eq:force-of-system-of-conductors-potentials-held-constant-capacitance>
 #remark[
   The first two laws of thermodynamics give
   $
@@ -98,3 +100,37 @@ $
   $
   whence the _Helmholtz free energy_ $F$ is a natural function of temperature and volume.
 ]
+=== The Difference between $U_"E"$ and $hat(U)_"E"$
+It is our present intention to give light to a second rather crucial distinctions between the fixing of $va(Q)$ and that of $va(phi)$; consider a configuration where each conductor is either grounded or otherwise conductively attached to a charge reservoir, whereupon if we were to proceed from @eq:force-of-system-of-conductors-potentials-held-constant-capacitance whilst bogusly assuming $va(F)_k attach(=, t: ?) -pdv(U_"E", va(r)_k)$, we would obtain
+$
+  va(F)_k attach(=, t: ?) -pdv(U_"E", va(r)_k) = -pdv(, va(r)_k) [1/2 sum_i sum_j phi_i phi_j C_(i j)] = -1/2 sum_(i = 1)^N sum_(j = 1)^N phi_i phi_j^N pdv(C_(i j), va(r)_k),
+$
+which is the precise opposite quantity averred from the capacitance representation in @eq:total-electrostatic-energy-of-a-system-of-conductors-alternates. We found in @eq:potential-and-force-of-system-of-conductors-potentials-held-constant that the correct quantity to differentiate was $hat(U)_"E"$.
+
+The fundamental issue of the aforementioned calculation $va(F) = -pdv(U_"E", va(r))$ is that the incorrect variables being held constant renders a misinterpretation of the energy of the system. The representation @eq:force-of-system-of-conductors-potentials-held-constant-capacitance assumes conductors in isolation, whereas their affixations to charge reservoirs enjoins that electrostatic effects due to transfer with reservoirs are being performed externally. Rather, the derived force $va(F)_k$ must take into account the potential of a system involving the reservoirs themselves.
+
+Consider $N$ conductors each connected to batteries $B_k$ insomuch that their potentials are each fixed at $phi_k$. In electrostatic equilibrium, the combined effects of other conductors exert a force $va(F)_k$ on the $k$-the conductor. Apply a quasi-static virtual displacement $delta va(r)_k$ to the center of mass of the $k$-th conductor, whereupon the enclosed charges on each conductor $Q_k$ each virtually change by a value of $delta Q_k$. Enlarge the considered system to encapsulate the batteries, whence
+$
+  delta E_"sys" = va(F)_k dot delta va(r)_k + delta U_"E" + delta E_"battery"
+$
+from the conservation of energy. Alternatively, we may write
+$
+  delta K + delta U_"tot" = W_"req. to move"
+$
+(where $W$ is the work required to quasi-statically move $va(r)_k$ against the electrostatic force $va(F)_k$, given by $-va(F)_k dot delta va(r)_k$). Quasi-staticity entails $delta K = 0 = K$. In either case the relation holds. Using the latter of @eq:potential-and-force-of-system-of-conductors-potentials-held-constant, we must have
+$
+  va(F)_k dot delta va(r)_k = -delta hat(U)_"E",\
+  delta hat(U)_"E" = delta U_"E" + delta U_"battery" = 1/2 sum_i phi_i delta Q_i + delta U_"battery"
+$
+by @eq:total-electrostatic-energy-of-a-system-of-conductors. Moreover, $delta E_"battery" = -W_"battery"$ is the work required to maintain constant potential, or the work to supply $delta Q_i$ for each $i$ to the $i$-th conductor:
+$
+  delta E_"battery" & = -W_"battery" = -sum_i delta Q_i #[[$Delta phi$ from $phi = 0$ end of battery to equipotential]] \
+                    & = -sum_i delta Q_i phi_i,
+$
+which confirms that
+$
+  delta hat(U)_"E" = -1/2 sum_i delta Q_i phi_i.
+$
+We do aver that $hat(U)_"E"$ is the natural quantity to use in consideration of fixed potential configurations.
+
+With all these averred differences between the fixed-charge and fixed-potential system, it may be become rather unintuitive that fixing different quantities and displacing $va(r)_k$ results in the different force expression in @eq:potential-and-force-of-system-of-conductors-charges-held-constant and @eq:potential-and-force-of-system-of-conductors-potentials-held-constant. It may appear that the force switches direction depending on the quantity to be held fixed. However, the virtual displacement we applied were imagined and not real; the force experienced at a given moment is dependent on the charges and potentials at a given instant, not on the ensuing moment or procession.
