@@ -16,7 +16,7 @@ The energy stored in a (two-conductor) capacitor is of particular importance in 
 $
   U_"E" ["capacitor"] = 1/2 integral rho phi = 1 /2 Q Delta phi = 1 / 2 C (Delta phi)^2 = Q^2 / (2 C) \
   U_"E" ["capacitor"] = 1/2 Q^2 (S_(1 1) - 2 S_(1 2) + S_(2 2))
-$
+$ <eq:total-electrostatic-energy-of-a-capacitor>
 wherein $C$ is the capacitance. The expression $1 / 2 C (Delta phi)^2$ proves that $C$ must be a nonnegative quantity. The energy of a single conductor in isolation with self-capacitance $C$ is similarly
 $
   U_"E" ["conductor"] = 1/2 Q phi = 1/2 C phi^2 = Q^2 / (2C).
@@ -103,7 +103,7 @@ $ <eq:force-of-system-of-conductors-potentials-held-constant-capacitance>
 === The Difference between $U_"E"$ and $hat(U)_"E"$
 It is our present intention to give light to a second rather crucial distinctions between the fixing of $va(Q)$ and that of $va(phi)$; consider a configuration where each conductor is either grounded or otherwise conductively attached to a charge reservoir, whereupon if we were to proceed from @eq:force-of-system-of-conductors-potentials-held-constant-capacitance whilst bogusly assuming $va(F)_k attach(=, t: ?) -pdv(U_"E", va(r)_k)$, we would obtain
 $
-  va(F)_k attach(=, t: ?) -pdv(U_"E", va(r)_k) = -pdv(, va(r)_k) [1/2 sum_i sum_j phi_i phi_j C_(i j)] = -1/2 sum_(i = 1)^N sum_(j = 1)^N phi_i phi_j^N pdv(C_(i j), va(r)_k),
+  va(F)_k attach(=, t: ?) -pdv(U_"E", va(r)_k) = -pdv(, va(r)_k) [1/2 sum_i sum_j phi_i phi_j C_(i j)] = -1/2 sum_(i = 1)^N sum_(j = 1)^N phi_i phi_j pdv(C_(i j), va(r)_k),
 $
 which is the precise opposite quantity averred from the capacitance representation in @eq:total-electrostatic-energy-of-a-system-of-conductors-alternates. We found in @eq:potential-and-force-of-system-of-conductors-potentials-held-constant that the correct quantity to differentiate was $hat(U)_"E"$.
 
@@ -133,4 +133,14 @@ $
 $
 We do aver that $hat(U)_"E"$ is the natural quantity to use in consideration of fixed potential configurations.
 
-With all these averred differences between the fixed-charge and fixed-potential system, it may be become rather unintuitive that fixing different quantities and displacing $va(r)_k$ results in the different force expression in @eq:potential-and-force-of-system-of-conductors-charges-held-constant and @eq:potential-and-force-of-system-of-conductors-potentials-held-constant. It may appear that the force switches direction depending on the quantity to be held fixed. However, the virtual displacement we applied were imagined and not real; the force experienced at a given moment is dependent on the charges and potentials at a given instant, not on the ensuing moment or procession. It is the two seemingly similar derivatives that differ in purport based on the quantity to be held fixed during the virtual differentiation. This is also why herein and in thermodynamics does one make so explicit the variables to be held fixed.
+With all these averred differences between the fixed-charge and fixed-potential system, it may be become rather unintuitive that fixing different quantities and displacing $va(r)_k$ results in the different force expression in @eq:potential-and-force-of-system-of-conductors-charges-held-constant and @eq:potential-and-force-of-system-of-conductors-potentials-held-constant. It may appear that the force switches direction depending on the quantity to be held fixed. However, the virtual displacement we applied were imagined and not real; the force experienced at a given moment is dependent on the charges and potentials at a given instant, not on the ensuing moment or procession. It is the two seemingly similar derivatives that differ in purport based on the quantity to be held fixed during the virtual differentiation. This is also the reason wherefor herein and in thermodynamics does one render so explicit the variables to be held fixed (via subscripting).
+
+We may apply the presently determined results to a two-conductor capacitor the capacitance whereof we denote by $C$. The results here will demonstrate that the two methods of determining $va(F)$ are indeed equivalent. Expressing $U_"E"$ as a natural function of position and charge (fixing charge), the results of @eq:total-electrostatic-energy-of-a-capacitor imply
+$
+  va(F)_1 = -pdv(U_"E", va(r)_1) = -pdv(, va(r)_k) Q^2 / (2 C) = U_"E" / C pdv(C, va(r)_k),
+$
+whereas fixing potential implies
+$
+  va(F)_1 = pdv(U_"E", va(r)_1) = pdv(, va(r)_1) [1/2 C (Delta phi)^2] = 1/2 (Delta phi)^2 pdv(C, va(r)_1) = U_"E" / C pdv(C, va(r)_1),
+$
+(the exact same).

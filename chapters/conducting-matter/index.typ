@@ -6,6 +6,7 @@
     include "capacitance/index.typ"
     include "two-conductor-capacitor/index.typ"
     include "energy-and-force-of-a-system-of-conductors/index.typ"
+    include "real-conductors/index.typ"
   },
 )
 
