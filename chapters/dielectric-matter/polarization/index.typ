@@ -84,8 +84,8 @@ $
 whereby tensorial Divergence Theorem allows the reduction thereof into two integrals:
 $
   dv(, t) va(P)_"Lorentz" (va(r)) &= -1 / (op("vol") Omega) integral.triple_Omega [divp (va(j)(va(r)', t) times.o va(xi)) - va(j)(va(r)', t) dot gradp times.o va(xi)] dif^3 r' \
-  &= 1 / (op("vol") Omega) [integral.triple_Omega va(j)(va(r)', t) dot gradp times.o va(xi) dif^3 r' - integral.surf_(partial Omega) dSv dot (va(j)(va(r)', t) times.o va(xi))] \
-  &= 1 / (op("vol") Omega) [integral.triple_Omega va(j)(va(r)', t) dif^3 r' - integral.surf_(partial Omega) va(xi) (va(j)(va(r)', t) dot dSv)] \
-  va(P)_"Lorentz" &= va(P)_"modern" - 1 / (op("vol") Omega) integral_(-oo)^oo integral.surf_(partial Omega) va(xi) (va(j)(va(r)', t) dot dSv) dt.
+  &= 1 / (op("vol") Omega) [integral.triple_Omega va(j)(va(r)', t) dot gradp times.o va(xi) dif^3 r' - integral.surf_(partial Omega) dSv' dot (va(j)(va(r)', t) times.o va(xi))] \
+  &= 1 / (op("vol") Omega) [integral.triple_Omega va(j)(va(r)', t) dif^3 r' - integral.surf_(partial Omega) va(xi) (va(j)(va(r)', t) dot dSv')] \
+  va(P)_"Lorentz" &= va(P)_"modern" - 1 / (op("vol") Omega) integral_(-oo)^oo integral.surf_(partial Omega) va(xi) (va(j)(va(r)', t) dot dSv') dt.
 $
-This is to say that the Lorentz polarization model does not take into full account the contribution of polarization due to current flowing _between_ adjacent Lorentz cells. However it does transpire, as we will substantiate in the proceeding section, that once the polarization has been correctly obtained, through whatever auxiliary means, the Lorentz interpretation as a volumetric dipole density does prove to be of mathematical veracity.
+This is to say that the Lorentz polarization model does not take into full account the contribution of polarization due to current flowing _between_ adjacent Lorentz cells ($va(j) dot vu(n)$ corresponds to the current density flux). However it does transpire, as we will substantiate in the proceeding section, that once the polarization has been correctly obtained, through whatever auxiliary means, the Lorentz interpretation as a volumetric dipole density does prove to be of mathematical veracity.
