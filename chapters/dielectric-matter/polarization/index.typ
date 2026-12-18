@@ -49,6 +49,43 @@ thus the integral of the polarization is the dipole moment of a dielectric. Furt
 ]
 The macroscopic limit of $Omega$ replaces the entire dielectric with a continuous distribution of point dipoles.
 
-The given model above proves to be of intuitive veracity. With respect to practicality however, it is averred to be a rather poor approximation of true polarization. In part, this is due to the rapid fluctuations and perceived singularities at a microscopic level, which collectively render the selection of $Omega$ impossible without introducing ambiguity. Examples are provided in @todo, where the choice of different cells can give rise to oppositely directed $va(P)$.
+The given model above proves to be of intuitive veracity. With respect to practicality however, it is averred to be a rather poor approximation of true polarization. In part, this is due to the rapid fluctuations and perceived singularities at a microscopic level, which collectively render the selection of $Omega$ impossible without introducing ambiguity. Examples are provided in @todo, where the choice of different cells can give rise to oppositely directed $va(P)$. More potently, it does not render into consideration the "bond charges" unavoidable at the boundary of cells and whensoever chemical bonding is important.
 
-More recently in history was an unambiguous typification of polarization introduced, which abandons the Lorentz model.
+More recently in history was an unambiguous typification of polarization introduced, which abandons the Lorentz model. We first take inspiration from what the former attempts. For a finite neutral sample containing charges $q_i$ at time-varying positions $va(r)_i$, the total dipole moment is
+$
+  va(p)(t) = sum_i q_i va(r)_i (t),
+$
+whence letting $va(j) = va(j)_"micro"$ denote the _microscopic_ current density (the calculation whereof typically relies on quantum methods),
+$
+  dv(va(p), t) = sum_i q_i va(v)_i (t) = integral.triple_Omega va(j)(va(r), t) dif^3 r.
+$
+Identifying a sample volume $Omega$ and $va(P) = va(p) / (op("vol") Omega)$, we obtain
+$
+  dv(va(P), t) = chev(va(j)(t)) ==> Delta va(P) = integral_(t_"init")^(t_"final") chev(va(j)(t)) dt.
+$
+It is convenient to treat $t = -oo$ as a state wherein the material is entirely unpolarized and increases to its final polarization state as $t -> oo$. Therefore as stationary quantum-electrical equilibrium is reached, $va(j)(oo) = 0$, whence thus it is appropriate to write
+$
+  va(P) = integral_(-oo)^oo chev(va(j)(t)) dt = 1 / (op("vol") Omega) integral.triple_Omega integral_(-oo)^oo va(j)_"micro" (va(r), t) dt dif^3 r.
+$
+Where we consider $Omega = Omega_va(r)$ to be a small Lorentz cell about $va(r)$,
+#definition[
+  $
+    va(P)(va(r)) = 1 / (op("vol") Omega) integral.triple_Omega integral_(-oo)^oo va(j)_"micro" (va(r)', t) dt dif^3 r'.
+  $
+]
+The definition provided above is considered to be most accurate by experimental identification with the induced charge densities. Commonly is it used in verification of the Lorentz model. It may appear rather unclear where the differences appear between the two models. It is in fact due to a rather obscure boundary term if we attempt to forsake the microscopic charge density for the current density in the Lorentz model:
+$
+  dv(, t) va(P)_"Lorentz" (va(r)) = 1 / (op("vol") Omega) integral.triple_Omega dv(rho_"micro", t) (va(r)') va(xi) dif^3 r',
+$
+wherein if we apply the microscopic continuity equation (@eq:charge-continuity),
+$
+  dv(, t) va(P)_"Lorentz" (va(r)) & = -1 / (op("vol") Omega) integral.triple_Omega divp va(j)(va(r)', t) va(xi) dif^3 r',
+$
+whereby tensorial Divergence Theorem allows the reduction thereof into two integrals:
+$
+  dv(, t) va(P)_"Lorentz" (va(r)) &= -1 / (op("vol") Omega) integral.triple_Omega [divp (va(j)(va(r)', t) times.o va(xi)) - va(j)(va(r)', t) dot gradp times.o va(xi)] dif^3 r' \
+  &= 1 / (op("vol") Omega) [integral.triple_Omega va(j)(va(r)', t) dot gradp times.o va(xi) dif^3 r' - integral.surf_(partial Omega) dSv dot (va(j)(va(r)', t) times.o va(xi))] \
+  &= 1 / (op("vol") Omega) [integral.triple_Omega va(j)(va(r)', t) dif^3 r' - integral.surf_(partial Omega) va(xi) (va(j)(va(r)', t) dot dSv)] \
+  va(P)_"Lorentz" &= va(P)_"modern" - 1 / (op("vol") Omega) integral_(-oo)^oo integral.surf_(partial Omega) va(xi) (va(j)(va(r)', t) dot dSv) dt.
+$
+This is to say that the Lorentz polarization model does not take into full account the contribution of polarization due to current flowing _between_ adjacent Lorentz cells. However it does transpire, as we will substantiate in the proceeding section, that once the polarization has been correctly obtained, through whatever auxiliary means, the Lorentz interpretation as a volumetric dipole density does prove to be of mathematical veracity.

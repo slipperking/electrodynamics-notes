@@ -37,24 +37,24 @@ It is imperative to impose the aforesaid condition in utilizing the previous res
 
 The current $I$, which can be thought to be the one-dimensional analogue of the discussed cases in @sec:current-density, is the amount of charge per unit time passing any specified point in the wire, which we shall consider to be an approximation of a three-dimensional tubular wire with line element $dif va(ell)_k$, where at a specified point $va(r)_k$ with cross section $S_va(r)_k$ we must have
 $
-  I_k dif va(ell)_k = integral.double_S va(J)_k (va(r)'_k) dot dif va(S)'_k dif va(ell)_k
+  I_k dif va(ell)_k = integral.double_S va(j)_k (va(r)'_k) dot dif va(S)'_k dif va(ell)_k
 $
-Since the cross-sectional element $dif va(S)'_k$ points in the same direction as $dif va(ell)_k$ and as $va(J)$ assuming the absence of transverse currents,
+Since the cross-sectional element $dif va(S)'_k$ points in the same direction as $dif va(ell)_k$ and as $va(j)$ assuming the absence of transverse currents,
 $
-  I_k dif va(ell)_k = integral.double_S va(J)_k dif S'_k dif ell_k = integral.double_S va(J)_k [dif^3 r'_k],
+  I_k dif va(ell)_k = integral.double_S va(j)_k dif S'_k dif ell_k = integral.double_S va(j)_k [dif^3 r'_k],
 $
 whence this three-dimensional generalization transforms the Biot--Savart representation to the consequent space _definition_ of the magnetic field:
 $
   va(B)(va(r)) &= mu_0 / (4 uppi) sum_(k=1)^N integral.cont_L_k I_k dif va(ell)_k times (va(r) - va(r)_k) / norm(va(r) - va(r)_k)^3 \
-  &= mu_0 / (4 uppi) sum_(k=1)^N integral.cont_L_k integral.double_S va(J)_k (va(r)'_k) dif^3 r'_k times (va(r) - va(r)_k) / norm(va(r) - va(r)_k)^3 \
-  &= mu_0 / (4 uppi) integral.triple va(J) (va(r)') times (va(r) - va(r)') / norm(va(r) - va(r)')^3 dif^3 r'.
+  &= mu_0 / (4 uppi) sum_(k=1)^N integral.cont_L_k integral.double_S va(j)_k (va(r)'_k) dif^3 r'_k times (va(r) - va(r)_k) / norm(va(r) - va(r)_k)^3 \
+  &= mu_0 / (4 uppi) integral.triple va(j) (va(r)') times (va(r) - va(r)') / norm(va(r) - va(r)')^3 dif^3 r'.
 $
-The term _magnetostatics_ supplements the _steady-current_ condition $div va(J) = 0$, by introducing
+The term _magnetostatics_ supplements the _steady-current_ condition $div va(j) = 0$, by introducing
 $
-  pdv(va(E), t) = pdv(va(B), t) = pdv(rho, t) = pdv(va(J), t) = 0.
+  pdv(va(E), t) = pdv(va(B), t) = pdv(rho, t) = pdv(va(j), t) = 0.
 $ <eq:magnetostatics-condition>
 Furtherances in experimental development, equating the described phenomena with the behavior of permanent magnets, gave rise to
 $
-  div va(B) = 0 wide "and" wide curl va(B) = mu_0 va(J).
+  div va(B) = 0 wide "and" wide curl va(B) = mu_0 va(j).
 $
 There is no universally agreed upon name given to the first equation. It is, as we shall thus describe, often referred to as _Gauss' Law for Magnetism_, the validity whereof holds even outside the magnetostatic case. The second equation, which is valid solely in the magnetostatic case, is referred to as _Ampère's Law_. Suitable modifications are necessitated to generalize beyond the magnetostatic case.

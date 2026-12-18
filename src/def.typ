@@ -45,3 +45,7 @@
 #let deltatheta = $delt(theta)$
 #let deltaphi = $delt(phiaz)$
 
+#let dV = $dif^3 r$
+#let dSv = $dif va(S)$
+#let dS = $dif S$
+#let fpe = $4 upright(pi) epsilon_0$
