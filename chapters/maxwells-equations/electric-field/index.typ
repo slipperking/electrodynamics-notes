@@ -214,7 +214,7 @@ $
 $
 which once again is the electric field due to a single point charge $sigma uppi R^2$ at the origin. Lastly, we consider the case of a time-independent surface density distribution on a spherical shell of radius $R > 0$ centered at the origin, which will prove analogous to the case of the gravitational force.
 #theorem[Spherical Shell Theorem][
-  Let $S$ be the hollow sphere centered at the origin of radius $R$ carrying a uniform surface charge distribution $sigma$. Then the electric field vanishes at all points within the sphere, and attains values equal to if $S$ was a point charge $4 uppi R^2 sigma$ outside the sphere.
+  Let $S$ be the hollow sphere centered at the origin of radius $R$ carrying a uniform surface charge distribution $sigma$. Then the electric field vanishes at all points enclosed by the sphere, and attains values equal to if $S$ was a point charge $4 uppi R^2 sigma$ whensoever evaluated outside the sphere.
 ] <thm:spherical-shell>
 #proof[
   A transformation of $op("SO")(3)$ permits the assumption of the observation point lying on the nonnegative $z$-axis at $va(z) = z vu(z)$. By @eq:electric-field-surface-line, writing
