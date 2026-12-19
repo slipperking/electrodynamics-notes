@@ -54,6 +54,18 @@ $
 $ <eq:dielectric-polarization-superposition-of-dipoles-intermediate>
 The potential of a point dipole placed at $va(r)'$ evaluated at $va(r)$ was given in @sec:electric-dipole to be
 $
-  phi_2 (va(r)) = -1 / (4 uppi epsilon_0) va(p) dot grad 1 / norm(va(r) - va(r)').
+  phi_("dipole at" va(r)') (va(r)) = -1 / (4 uppi epsilon_0) va(p) dot grad 1 / norm(va(r) - va(r)').
 $
 Thus considering $va(P)$ to be a volume dipole density, we see that @eq:dielectric-polarization-superposition-of-dipoles-intermediate is simply the superposition of point dipole potentials with the dipole moment $dif va(p) = va(P) dif^3 r$. It was previously averred that the Lorentz model was applicable only to a limited subset of real dielectric matter. It is also known that point dipoles are fictitious and appear only as the result a macroscopic limits. But the representation of the polarization fields as the superposition of dipole fields herein is perfectly mathematically valid, demonstrating the validity of his philosophy. Therefore, the conclusions he drew about polarization are nonetheless correct; it remains to determine a better method of obtaining $va(P)$ before the application of further results.
+
+This particular viewpoint of polarization as a dipole density gives rise to an alternate expression (as provided by some authors) for @eq:dielectric-polarization-potential-electric-fields; superposing dipole fields (the expression given in @sec:electric-dipole) gives
+$
+  va(E)^dagger_"P" (va(r)) = 1 / (4 uppi epsilon_0) integral.triple_V (3 vu(xi)(va(P) dot vu(xi)) - va(P)) / xi^3 dif^3 r'.
+$
+Herein do we distinguish between this quantity $va(E)^dagger_"P"$ and the quantity $va(E)_"P" = -grad phi_"P"$---this is due to the rather inconvenient fact that $va(E)^dagger_"P"$ diverges for $va(r) in V$---the calculation is perfectly valid for $va(r) in.not V$. This divergence may be accounted for by scooping out a suitable cavity of vanishing size. However it does transpire that the integrated value would depend on the precise shape of the cavity.
+
+Rather fortunately however, the discussions in @sec:singularity-at-the-origin correctly ameliorate this by identifying the necessary cavity as a sphere. With the Cauchy principal value referring to the spherical cavity,
+$
+  va(E)_"P" (va(r)) &= integral.triple_V [1 / (4 uppi epsilon_0) pv (3 vu(xi)(va(P) dot vu(xi)) - va(P)) / xi^3 - (va(P)) / (3 epsilon_0) delta(va(xi))] dif^3 r' \
+  &= 1 / (4 uppi epsilon_0) pv integral.triple_V (3 vu(xi)(va(P) dot vu(xi)) - va(P)) / xi^3 dif^3 r' - (va(P)(va(r))) / (3 epsilon_0).
+$ <eq:dielectric-polarization-electric-field-principal-value>

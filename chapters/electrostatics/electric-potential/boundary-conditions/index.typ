@@ -259,10 +259,10 @@ where $pdv(phi, n)$ is the normal derivative. @eq:electrostatic-surface-boundary
 /*
 
 Suppose there were a surface $S$ carrying a surface charge density distribution $sigma(va(r))$  */
-
+==== The Force Density on a Charged Surface
 Permit the consideration of the following problem, which will also give rise to an alternate method to obtain the preceding result:
 
-For a given $va(r)' in S$, what would be the electrostatic force-per-unit-area experienced thereat by the rest of the distribution?
+For a given $va(r)' in S$, what would be the electrostatic force-per-unit-area experienced thereat by the remainder of the distribution?
 
 Allow us to draw a sufficiently small disk $D subset.eq S$ on the surface, centered at $va(r)'$ of radius $epsilon > 0$, such that we may assume the normal vector is constant everywhere. Where the "above"-pointing normal vector of $D$ at $va(r)'$ is $vu(n)$, the electric field at $va(r)_"above" = va(r)' + delta vu(n)$ is given by
 $

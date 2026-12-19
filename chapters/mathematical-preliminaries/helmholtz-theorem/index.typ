@@ -6,7 +6,7 @@
 #theorem[Helmholtz Decomposition Theorem][
   For a sufficiently smooth time-independent vector field $va(F) : V subset.eq RR^3 -> RR^3$, the Helmholtz Decomposition Theorem guarentees the existence of a decomposition of $va(F)$ by an irrotational field $va(F)_parallel$ with zero curl and a solenoidal field $va(F)_perp$ with zero divergence. Moreover, $exists phi$ such that $-grad phi = va(F)_parallel$, known as the _scalar potential_ of $va(F)_parallel$; and $exists va(A)$, the _vector potential_ of $va(F)_perp$, such that $va(F)_perp = curl va(A)$. Then
   $ va(F) = curl va(A) - grad phi. $
-]
+] <thm:helmholtz-decomposition>
 A given decomposition may be explicitly given by:
 $
   phi(va(r)) = 1 / (4 uppi) [integral.triple_V (divp va(F)(va(r)')) / norm(va(r)' - va(r)) dif^3 r' - integral.surf_(partial V) (va(F)(va(r)')) / norm(va(r)' - va(r)) dot dif va(S)']
@@ -17,10 +17,10 @@ $
 $
 where $divp(dot), curlp(dot)$ are the respective divergence and curl with respect to the integration variable $va(r)'$. The given representations are valid only if the integrals converge.
 
-If $V = RR^3$, then the surface terms may be elided when $va(F)(va(r)) = order(1 / r)$:
+If $V = RR^3$, then the surface terms may be elided when $va(F)(va(r)) = order(1 / r)$ (as is practically the case):
 $
   phi(va(r)) = 1 / (4 uppi) integral.triple_(RR^3) (divp va(F)(va(r)')) / norm(va(r)' - va(r)) dif^3 r', wide va(A)(va(r)) = 1 / (4 uppi) integral.triple_(RR^3) (curlp va(F)(va(r)')) / norm(va(r)' - va(r)) dif^3 r'.
-$
+$ <eq:helmholtz-decomposition-explicit-form-without-surface-terms>
 Moreover, the representation above is unique for all decompositions with potentials $phi$ and $va(A)$ that vanish at $oo$.
 #proof[
   By the filtering property, letting $grad(dot), curl(dot), div(dot), laplacian(dot)$ denote the differential operators with respect to $va(r)$, we have
