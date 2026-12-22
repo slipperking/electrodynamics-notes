@@ -5,6 +5,7 @@
     include "polarization/index.typ"
     include "fields-produced-by-polarized-matter/index.typ"
     include "the-total-electric-field/index.typ"
+    include "simple-dielectric-matter/index.typ"
   },
 )
 A _dielectric_ (or _insulator_) describes a medium which does not completely screen an external macroscopic electric field $va(E)_"ext"$ from its interior.

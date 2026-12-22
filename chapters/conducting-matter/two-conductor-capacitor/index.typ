@@ -63,7 +63,15 @@ $
   C = Q / (phi_1 - phi_2) = (epsilon_0 integral.surf_S va(E) dot dif va(S)) / (integral_("cond." 1)^("cond." 2) va(E) dot dif va(ell)).
 $
 Perhaps the most ubiquitous example of a two-conductor capacitor is the capacitor formed by two flat parallel plates of area $A$ separated by a distance $d$. Near the edges of a the plates will one observe _fringing effects_, which are generally negligible when $d << sqrt(A)$.
-
-@todo
+#theorem[Capacitance of a Parallel Plate Capacitor][
+  The capacitance of a parallel plate capacitor of area $A$ and distance $d$, whensoever $d << sqrt(A)$, is approximated by
+  $
+    C approx (epsilon_0 A) / d
+  $
+  when sufficiently far from the boundary, whereupon fringing effects are negligible.
+] <thm:capacitance-of-a-parallel-plate-capacitor>
+#proof[of @thm:capacitance-of-a-parallel-plate-capacitor][
+  ..
+]
 
 Earth's self-capacitance is estimated (by @eq:self-capacitance-of-a-sphere) to be approximately $qty("710", "uF")$. Yet humans are able to create ultracapacitors with capacitances up to some $qty("12000", "F")$. The two describe somewhat different quantities but does shines light on the importance of the mutual capacity contribution.
