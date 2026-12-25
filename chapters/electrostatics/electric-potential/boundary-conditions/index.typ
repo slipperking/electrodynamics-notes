@@ -281,7 +281,7 @@ We provide an alternate proof that better aligns @eq:electrostatic-surface-bound
       &wide wide""+ integral.double_S psi va(E)_"below" dot dSv_"pointing above" - integral.triple_"below" psi div va(E) dif^3 r)\
     &= integral.double_S sigma psi dif S
   $
-  by integration by parts. Using $div va(E) = rho = 0$, the triple integrals may be elided, whence letting $vu(n) = vu(n)_"pointing above" = -vu(n)_"pointing below"$,
+  by integration by parts. Using $div va(E) = rho = 0$ whensoever off $S$, the triple integrals may be elided, whence letting $vu(n) = vu(n)_"pointing above" = -vu(n)_"pointing below"$,
   $
     epsilon_0 integral.double_S psi (va(E)_"above" - va(E)_"below") dot vu(n) dS = integral.double_S sigma psi dif S,
   $
@@ -297,7 +297,7 @@ We provide an alternate proof that better aligns @eq:electrostatic-surface-bound
     & = (integral.triple_"above" + integral.triple_"below") va(E) dot (curl va(psi)) dif^3 r \
     & = integral.double_S (va(psi) times va(E)_"above") dot dSv_"pointing below" + integral.triple_"above" va(psi) dot (curl va(E)) dif^3 r \
     &wide wide + "" integral.double_S (va(psi) times va(E)_"below") dot dSv_"pointing above" + integral.triple_"below" va(psi) dot (curl va(E)) dif^3 r \
-    &= integral.double_S (va(psi) times Delta va(E)) dot dSv_"pointing below"= integral.surf (vu(n)_"above" times Delta va(E)) dot va(psi) dS.
+    &= integral.double_S (va(psi) times Delta va(E)) dot dSv_"pointing below" = integral.double_S (vu(n)_"above" times Delta va(E)) dot va(psi) dS.
   $
   Therefore, choosing $va(psi) = vu(n)_"above" times Delta va(E)$, we obtain
   $
