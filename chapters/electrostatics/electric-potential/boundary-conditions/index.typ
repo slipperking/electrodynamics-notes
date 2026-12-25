@@ -256,9 +256,55 @@ $
   Delta va(E) = sigma / epsilon_0 vu(n) ==> Delta grad phi = -sigma / epsilon_0 vu(n) ==> Delta grad phi dot vu(n) = Delta pdv(phi, n) = -sigma / epsilon_0,
 $ <eq:electrostatic-surface-boundary-matching-condition>
 where $pdv(phi, n)$ is the normal derivative. @eq:electrostatic-surface-boundary-matching-condition is the _boundary matching condition_ for a surface charge distribution.
-/*
 
-Suppose there were a surface $S$ carrying a surface charge density distribution $sigma(va(r))$  */
+We provide an alternate proof that better aligns @eq:electrostatic-surface-boundary-matching-condition with @thm:gauss-law.
+#proof(collapsed: true)[of $sigma / epsilon_0 = vu(n) dot Delta va(E)$][
+  The surface density distribution can be written as a distributional volumetric density with
+  $
+    rho(va(r)) = sigma(va(r)_S) delta_S (va(r)),
+  $
+  where
+  $
+    va(r)_S = argmin_(va(r)' in S) xi
+  $
+  is the nearest-point projection of $va(r)$ onto $S$ (we may assume $va(r)$ sufficiently close to $S$ where no ambiguities arise). Subsequently, Gauss' Law (@thm:gauss-law) gives
+  $
+    epsilon_0 div va(E)(va(r)) = sigma(va(r)_S) delta_S (va(r)).
+  $
+  where $delta_S$ is defined distributionally by $integral.triple_(RR^3) delta_S psi dif^3 r = integral.double_S psi dif S$. For any test function $psi$,
+  $
+    epsilon_0 integral.triple psi div va(E) va(r) dif^3 r &= integral.triple sigma(va(r)_S) psi(va(r)) delta_S (va(r)) dif^3 r,
+  $
+  $
+    epsilon_0 integral.triple psi div va(E) va(r) dif^3 r &= -epsilon_0 (integral.triple_"above" + integral.triple_"below") grad psi dot va(E) dif^3 r \
+    &= -epsilon_0 (integral.double_S psi va(E)_"above" dot dSv_"pointing below" - integral.triple_"above" psi div va(E) dif^3 r \
+      &wide wide""+ integral.double_S psi va(E)_"below" dot dSv_"pointing above" - integral.triple_"below" psi div va(E) dif^3 r)\
+    &= integral.double_S sigma psi dif S
+  $
+  by integration by parts. Using $div va(E) = rho = 0$, the triple integrals may be elided, whence letting $vu(n) = vu(n)_"pointing above" = -vu(n)_"pointing below"$,
+  $
+    epsilon_0 integral.double_S psi (va(E)_"above" - va(E)_"below") dot vu(n) dS = integral.double_S sigma psi dif S,
+  $
+  whereby letting $psi = delta_S (va(xi))$ for every possible $va(r') in S$,
+  $
+    epsilon_0 (va(E)_"above" - va(E)_"below") dot vu(n) = sigma. qedhere
+  $
+]
+#proof(collapsed: true)[of $0 = vu(n) times Delta va(E)$][
+  We use integration by parts and $curl va(E) = 0$ to obtain (for any test function $va(psi)$)
+  $
+    0 &= integral.triple_(RR^3) va(psi) dot (curl va(E)) dif^3 r = integral.triple_(RR^3) va(E) dot (curl va(psi)) dif^3 r \
+    & = (integral.triple_"above" + integral.triple_"below") va(E) dot (curl va(psi)) dif^3 r \
+    & = integral.double_S (va(psi) times va(E)_"above") dot dSv_"pointing below" + integral.triple_"above" va(psi) dot (curl va(E)) dif^3 r \
+    &wide wide + "" integral.double_S (va(psi) times va(E)_"below") dot dSv_"pointing above" + integral.triple_"below" va(psi) dot (curl va(E)) dif^3 r \
+    &= integral.double_S (va(psi) times Delta va(E)) dot dSv_"pointing below"= integral.surf (vu(n)_"above" times Delta va(E)) dot va(psi) dS.
+  $
+  Therefore, choosing $va(psi) = vu(n)_"above" times Delta va(E)$, we obtain
+  $
+    0 = integral.surf psi^2 dS,
+  $
+  entailing $psi = 0$ everywhere.
+]
 ==== The Force Density on a Charged Surface
 Permit the consideration of the following problem, which will also give rise to an alternate method to obtain the preceding result:
 

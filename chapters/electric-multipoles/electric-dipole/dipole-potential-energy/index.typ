@@ -54,6 +54,7 @@ wherein $va(N)$ is defined as in @sec:dipole-force-and-torque. If instead consid
 $
   delta V_"E" = - delta va(theta) dot [va(p) times va(E)_"ext"]= - delta va(theta) dot va(N)_va(r).
 $
+==== The Total Electrostatic Energy of a System of Point Dipoles
 We now characterize the total electrostatic energy $U_"E"$ in a system of point dipoles, by method of assemblage. In greater specificity, consider $n$ point dipoles with moments $va(p)_k$ respectively at $va(r)_k$. The discussion in @sec:total-electrostatic-energy gives this quantity to be
 $
   U_"E" = sum_(j = 1)^n sum_(k = 1)^(j - 1) W_(j k) = 1 / 2 sum_(j = 1)^n sum_(k = 1 \ k != j)^n W_(j k),

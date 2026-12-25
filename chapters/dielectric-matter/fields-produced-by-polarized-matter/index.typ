@@ -7,9 +7,9 @@ $
 and a substitution with @eq:dielectric-polarization-conditions gives
 $
   phi_"P" (va(r)) = -1/(4 uppi epsilon_0) integral.triple_V (divp va(P) (va(r)')) / xi dif^3 r' + 1 / (4 uppi epsilon_0) integral.surf_S (va(P) (va(r)')) / xi dot dif va(S)',\
-  va(E)_"P" (va(r)) = -1/(4 uppi epsilon_0) integral.triple_V (divp va(P) (va(r)')) / xi^3 va(xi) dif^3 r' + 1 / (4 uppi epsilon_0) integral.surf_S dif va(S)' dot (va(P) (va(r)') times.o va(xi)) / xi^3.
+  va(E)_"P" (va(r)) = -1 / (4 uppi epsilon_0) integral.triple_V (divp va(P) (va(r)')) / xi^3 va(xi) dif^3 r' + 1 / (4 uppi epsilon_0) integral.surf_S dif va(S)' dot (va(P) (va(r)') times.o va(xi)) / xi^3.
 $ <eq:dielectric-polarization-potential-electric-fields>
-A _uniformly polarized_ sample ($grad times.o va(P) = 0$) simplifies @eq:dielectric-polarization-potential-electric-fields considerably as $divp va(P)(va(r)') = 0$, whence the Divergence Theorem (@thm:divergence) entails
+The electric field $va(E)_"P"$ produced by a polarization $va(P)$ is known as the _depolarization field_. A _uniformly polarized_ sample ($grad times.o va(P) = 0$) simplifies @eq:dielectric-polarization-potential-electric-fields considerably as $divp va(P)(va(r)') = 0$, whence the Divergence Theorem (@thm:divergence) entails
 $
   va(E)_"P" (va(r)) & = 1 / (4 uppi epsilon_0) integral.surf_S dif va(S)' dot (va(P) times.o va(xi)) / xi^3 = 1 / (4 uppi epsilon_0) integral.triple_V divp (va(P) times.o va(xi)) / xi^3 dif^3 r' \
   & = 1 / (4 uppi epsilon_0) integral.triple_V partial'_i [P_i va(xi) / xi^3] dif^3 r' = -1 / (4 uppi epsilon_0) P_i partial_i integral.triple_V va(xi) / xi^3 dif^3 r' \
