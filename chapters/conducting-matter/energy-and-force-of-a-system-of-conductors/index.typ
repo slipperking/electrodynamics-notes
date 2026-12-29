@@ -21,6 +21,24 @@ wherein $C$ is the capacitance. The expression $1 / 2 C (Delta phi)^2$ proves th
 $
   U_"E" ["conductor"] = 1/2 Q phi = 1/2 C phi^2 = Q^2 / (2C).
 $
+The use of energy gives a concise resolution to the substantiation behind the approximation in @thm:capacitance-of-a-parallel-plate-capacitor:
+#proof[of @thm:capacitance-of-a-parallel-plate-capacitor][
+  Without loss of generality assume the conducting plate of $-Q$ to be embedded within ${z = 0}$ and likewise that of $Q$ to be embedded within ${z = d}$. @eq:total-electrostatic-energy-of-a-capacitor and @eq:electrostatic-field-energy entail that
+  $
+    U_"E" = 1 / 2 C (Delta phi)^2 = epsilon_0 / 2 integral.triple_(RR^3) E^2 dV >= epsilon_0 / 2 integral.triple_(S times [0,d]) E_z^2 dV = epsilon_0 / 2 integral.double dx dy integral_0^d E_z (x,y,z)^2 dz.
+  $
+  The Cauchy--Schwarz theorem (see @slipperking2025complexanalysis, and in particular Hilbert Spaces) entails
+  $
+    Delta phi = integral_0^d E_z dz = chev(E_z, 1) <= norm(E_z) norm(1) = sqrt(integral_0^d E_z^2 dz) sqrt(integral_0^d dz),\
+    integral_0^d E_z^2 dz >= (Delta phi)^2 / d,
+  $
+  whereby
+  $
+    1 / 2 C (Delta phi)^2 >= epsilon_0 / 2 (Delta phi)^2 / d A ==> C >= (epsilon_0 A) / d.
+  $
+  #todo()
+]
+
 It has been previously determined the force experienced by a surface charge distribution due to an electric field in @sec:boundary-conditions to be (where the variables have been renamed to better suit our present purposes)
 $
   va(f) = sigma / 2 (va(E)_"in" + va(E)_"out")

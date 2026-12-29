@@ -28,7 +28,9 @@ Hence do we introduce the following constants:
 ]
 It may appear rather strange to define so many constants typifying the same relation. This however is due to the fact that they linearly relate slightly different variables: the susceptibility $chi$ describes a relation between $va(E)$ and $va(P)$; the permittivity satisfying $va(D) = epsilon va(E)$ describes a relation between $va(D)$ and $va(P)$; the relative permittivity describes the same constant but as a dimensionless scalar. Experimentally, all three relations apply well to macroscopic spatially-varying fields in a linear isotropic medium.
 
-Through statistical mechanical arguments, it has been ascertained $chi >= 0$ and subsequently $kappa >= 1$. We will simplify the arguments utilized to attain such a conclusion. The application of an electric field to the isotropic dielectric separates each superposed negatively and positively charged particle to induce a polarization (such a change is effected to lower the total energy of the dielectric system).
+It is likewise averred that these constants are local properties intrinsic to the material; hence auxiliary dielectric regions, of such shape as may be convenient, may be introduced into the argument, with the same constitutive relations obtaining therein and the constants remaining unchanged.
+
+Through statistical mechanical arguments, it has been ascertained $chi >= 0$ and subsequently $kappa >= 1$. A rather drastic simplification of the arguments utilized to attain such a conclusion will be effected. The application of an electric field to the isotropic dielectric separates each superposed negatively and positively charged particle to induce a polarization (such a change is effected to lower the total energy of the dielectric system).
 
 Neglecting quantum mechanical and other non-electrostatic effects, the quantity to be minimized is
 $
@@ -44,7 +46,15 @@ Assuming that $va(P) = epsilon_0 chi va(E)_"tot"$ from linear isotropy (noting i
 $
   epsilon_0 chi integral.triple va(E)_"tot" dot (va(E)_"tot" - va(E)_"P") dif^3 r >= 0.
 $
-#todo[]
+We may restrict our consideration to a dielectric in the shape of a thin needle (describable by an infinitely thin cylinder) whose length is parallel to the polarization. Immediately do we have $sigma_"P" ("lateral") = va(P) dot vu(n) = 0$ and $sigma_"P" ("bases") = va(P) dot vu(n) = plus.minus P$. Assume that the external field and needle are selected insomuch that $div va(P)$ is bounded therein by $M_1$ and that $va(P)$ is bounded by $M_2$ on the bases. Then using @eq:dielectric-polarization-potential-electric-fields,
+$
+  E_"P" (va(r)) <= M_1 / (4 uppi epsilon_0) integral.triple dV' / xi^2 + M_2 / (4 uppi epsilon_0) integral.double_"bases" dS' / xi^2 approx 0. #tag[($#[radius] << #[length]$)]
+$
+Therefore,
+$
+  epsilon_0 chi integral.triple E_"tot"^2 dV gt.tilde 0 ==> chi >= 0.
+$
+(Although practically, one cannot simply neglect non-electrostatic effects. It is impossible to contrive infinite charge separation or polarization; at a certain point will equilibrium be attained, with the consideration of quantum effects. Moreover, several assumptions and conclusions were used throughout the heuristic derivation. It is rather imperative to consider it a heuristic only, and nothing more.)
 #example[
   A point dipole of moment $va(p)_0$ is placed at the center of a linear isotropic dielectric sphere of dielectric constant $kappa$, whence a polarization is induced. Find the total dipole moment of the sphere.
 ] <ex:induced-dipole-moment-due-to-point-dipole-in-dielectric>
