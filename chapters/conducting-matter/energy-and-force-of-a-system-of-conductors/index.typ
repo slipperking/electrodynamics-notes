@@ -25,7 +25,7 @@ The use of energy gives a concise resolution to the substantiation behind the ap
 #proof[of @thm:capacitance-of-a-parallel-plate-capacitor][
   Without loss of generality assume the conducting plate of $-Q$ to be embedded within ${z = 0}$ and likewise that of $Q$ to be embedded within ${z = d}$. @eq:total-electrostatic-energy-of-a-capacitor and @eq:electrostatic-field-energy entail that
   $
-    U_"E" = 1 / 2 C (Delta phi)^2 = epsilon_0 / 2 integral.triple_(RR^3) E^2 dV >= epsilon_0 / 2 integral.triple_(S times [0,d]) E_z^2 dV = epsilon_0 / 2 integral.double dx dy integral_0^d E_z (x,y,z)^2 dz.
+    U_"E" = 1 / 2 C (Delta phi)^2 = epsilon_0 / 2 integral.triple_(RR^3) E^2 dV >= epsilon_0 / 2 integral.triple_(S times [0,d]) E_z^2 dV = epsilon_0 / 2 integral.double_S dx dy integral_0^d E_z (x,y,z)^2 dz.
   $
   The Cauchy--Schwarz theorem (see @slipperking2025complexanalysis, and in particular Hilbert Spaces) entails
   $

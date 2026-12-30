@@ -22,15 +22,15 @@ If $Q_f$ denotes the enclosed free charge, it is common to write the first equat
 #theorem[Gauss' Law][
   $
     Q_f = integral.triple div va(D) dV = integral.surf va(D) dot dSv.
-  $
-] <eq:dielectric-gauss-law>
+  $ <eq:dielectric-gauss-law>
+] <thm:dielectric-gauss-law>
 Rather understandably, the expressions obtained above may give a _false_ impression that the free charge is the sole contributor to the electric displacement field. We ameliorate all such misconceptions by applying the Helmholtz decomposition (@thm:helmholtz-decomposition and @eq:helmholtz-decomposition-explicit-form-without-surface-terms) to the equations set forth in @eq:electric-displacement-field-equations:
 $
   va(D)(va(r)) &= curl 1 / (4 uppi) integral.triple (curlp va(D)(va(r)')) / xi dV' - grad 1 / (4 uppi) integral.triple (divp va(D)(va(r)')) / xi dV' \
   &= curl 1 / (4 uppi) integral.triple (curlp va(P)(va(r)')) / xi dV' - grad 1 / (4 uppi) integral.triple (rho_f (va(r)')) / xi dV',
 $
 which brings ubiquitous clarity to the fact that $va(D)$ depends on the polarization.
-=== Boundary Conditions on $va(D)$
+=== Boundary Conditions on $va(D)$ <sec:boundary-conditions-electric-displacement-field>
 Much similar to the case of @sec:boundary-conditions, at the interface of polarized media it is frequent for charge to accumulate insomuch that a macroscopic limit gives rise to the typification thereof as a surface charge distribution.
 
 Considering such a surface $S$ to be the intersection of $partial R_"above", partial R_"below"$, the results in @sec:boundary-conditions give

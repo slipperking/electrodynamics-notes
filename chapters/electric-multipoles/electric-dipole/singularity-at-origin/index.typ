@@ -11,7 +11,7 @@ To allow a more detailed observation thereof, first we derive
   $
     va(p) = -3 epsilon_0 integral.triple_V va(E)(va(r)) dif^3 r.
   $
-]
+] <thm:electric-field-integrated-to-dipole>
 #proof[
   $
     integral.triple_V va(E)(va(r)) dif^3 r &= 1 / (4 uppi epsilon_0) integral.triple_V integral.triple_V (rho(va(r)')) / norm(va(r) - va(r)')^3 (va(r) - va(r)') dif^3 r' dif^3 r \

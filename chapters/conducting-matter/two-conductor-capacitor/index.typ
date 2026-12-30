@@ -64,7 +64,7 @@ $
 $
 Perhaps the most ubiquitous example of a two-conductor capacitor is the capacitor formed by two flat parallel plates of area $A$ separated by a distance $d$. Near the edges of a the plates will one observe _fringing effects_, which are generally negligible when $d << sqrt(A)$.
 #theorem[Capacitance of a Parallel Plate Capacitor][
-  The capacitance of a parallel plate capacitor of area $A$ and distance $d$, whensoever $d << sqrt(A)$, is approximated by
+  The capacitance of a (perfectly aligned) parallel plate capacitor of area $A$ and distance $d$, whensoever $d << sqrt(A)$, is approximated by
   $
     C approx (epsilon_0 A) / d
   $

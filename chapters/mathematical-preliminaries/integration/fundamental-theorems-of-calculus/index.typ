@@ -64,6 +64,38 @@ and its generalization
     integral.cont_(partial S) dif va(ell) times va(psi) = integral.double_S grad psi_k dif S_k - integral.double_S (div va(psi)) dif va(S). #qedhere
   $
 ]
+#corollary[Surface Divergence Theorem][
+  Where $va(F)(va(r)) in T_va(r) S$, $vu(n) = vu(n)_va(r) perp T_va(r) S$ is normal to the surface, and $vu(m) perp vu(n)_va(r)_(partial S)$ with $vu(m) perp T_va(r)_(partial S) partial S$ is the outward-pointing conormal,
+  $
+    integral.double_S (vaa(I) - vu(n)^(times.o 2)) : grad times.o va(F) dS = integral.double_S [(vaa(I) - vu(n)^(times.o 2)) dot grad] dot va(F) dS = integral.cont_(partial S) va(F) dot vu(m) dif ell.
+  $
+  (The tensor $vaa(I) - vu(n)^(times.o) 2$, whensoever contracted with a vector, effects a projection onto the tangent space of $S$ at the point whereat $vu(n)$ was determined.)
+] <cor:surface-divergence-theorem>
+#proof(collapsed: true)[of @cor:surface-divergence-theorem][
+  Our rationale is to apply Stokes' Theorem (@thm:stokes) to an auxiliary field such that simplifications allow for an expression consistent with the desired. First suitably extend $vu(n)$ and $vu(m)$ to a neighborhood of $S$ and $partial S$ respectively, for which we provide
+  $
+    vu(n) = vu(n)(va(r)) = vu(n)(va(r)_S), wide vu(m) = vu(m)(va(r)) = vu(m)(va(r)_(partial S))
+  $
+  with
+  $
+    va(r)_S = argmin_(va(r)' in S) xi, wide va(r)_(partial S) = argmin_(va(r)' in partial S) xi.
+  $
+  (The specific extension used is not of great importance.) By Stokes' Theorem,
+  $
+    integral.double_S dSv dot curl (vu(n) times va(F)) &= integral.cont_(partial S) (vu(n) times va(F)) dot dif va(ell) = integral.cont_(partial S) va(F) dot (dif va(ell) times vu(n)) \
+    &= integral.cont_(partial S) va(F) dot vu(m) dif ell,
+  $
+  and moreover
+  $
+    integral.double_S dSv dot curl (vu(n) times va(F)) &= integral.double_S dSv dot [(va(F) dot grad) vu(n) + vu(n) (div va(F)) - (vu(n) dot grad) va(F) - va(F) (div vu(n))] \
+    &= integral.double_S dS [vu(n) dot (va(F) dot grad) vu(n) + vu(n) dot vu(n) (div va(F)) - vu(n) dot (vu(n) dot grad) va(F) - vu(n) dot va(F) (div vu(n))] \
+    &= integral.double_S dS [1/2 (va(F) dot grad) (vu(n) dot vu(n)) + vaa(I) : (grad times.o va(F)) - vu(n)^(times.o 2) : (grad times.o va(F))],
+  $
+  wherein the first term has been simplified with the reverse product rule, the second by the realization that the $div va(F) = vaa(I) : grad times.o va(F)$, the third by the definition of a double contraction, and the final term has been elided by observation that $vu(n) perp va(F)$. Thus we have
+  $
+    integral.double_S dS (vaa(I) - vu(n)^(times.o 2)) : (grad times.o va(F)) dif S = integral.cont_(partial S) va(F) dot vu(m) dif ell. qedhere
+  $
+]
 and
 #theorem[Divergence Theorem][
   If $V subset RR^3$ is a region with boundary $partial V$, then for $va(F) : V -> RR^3$,

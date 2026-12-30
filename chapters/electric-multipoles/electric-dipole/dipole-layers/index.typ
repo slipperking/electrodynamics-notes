@@ -66,7 +66,7 @@ Denote by $vu(m) = vu(m)_(va(r)') = (dif va(ell)') / (dif ell') times vu(n)$ at 
 $
   integral.double_S divpsu(parallel) [va(tau)_parallel (va(r)') delta^3(va(r) - va(r)')] dif S' = integral.cont_(partial S) delta^3 (va(r) - va(r)') va(tau)_parallel (va(r)') dot vu(m)_(va(r)') dif ell'
 $
-Where
+by the surface divergence theorem (@cor:surface-divergence-theorem). Where
 $
   delta_(partial S)(va(r)) = integral.cont_(partial S) delta^3(va(r) - va(r)') dif ell', wide va(r)_(partial S) = argmin_(va(r)'' in partial S) norm(va(r) - va(r)''), \
   lambda(va(r)_(partial S)) = va(tau)_parallel (va(r)_(partial S)) dot vu(m)_(va(r)_(partial S)) = va(tau) (va(r)_(partial S)) dot vu(m)_(va(r)_(partial S)),
@@ -97,7 +97,7 @@ $
   rho(va(r)) &= lambda(va(r)_(partial S)) delta_(partial S) (va(r)) - [divsu(parallel) va(tau)_parallel (va(r)_S)] delta_S (va(r)) - [tau_perp (va(r)_S) vu(n)(va(r)_S) dot grad delta_S (va(r)) + [divsu(parallel) va(tau)_perp (va(r)_S)] delta_S (va(r))] \
   &= lambda(va(r)_(partial S)) delta_(partial S) (va(r)) - divsu(parallel) va(tau) (va(r)_S) delta_S (va(r)) - tau_perp (va(r)_S) vu(n)(va(r)_S) dot grad delta_S (va(r))
 $
-As it shall transpire the necessity to perform differential operations, for simplicity shall we extend $va(tau)$ and $vu(n)$ by $va(tau)(va(r)) = va(tau)(va(r)_S)$ and $vu(n)(va(r)) = vu(n)(va(r)_S)$.
+As it has transpired the necessity to perform differential operations, for simplicity, extend $va(tau)$ and $vu(n)$ by $va(tau)(va(r)) = va(tau)(va(r)_S)$ and $vu(n)(va(r)) = vu(n)(va(r)_S)$.
 #theorem[
   The volume distribution of an electric dipole layer characterized by a surface dipole moment density $va(tau)$ is
   $
