@@ -453,7 +453,7 @@ $
 $
 wherein $c$ is some arbitrary constant. Thus the Maximum Principle (@thm:maximum-principle) implies that $phi equiv c$ throughout $V_"cav"$, implying $E = 0$ therein. The matching conditions
 $
-  Delta va(E) = sigma / epsilon_0 vu(n)
+  [va(E)] = sigma / epsilon_0 vu(n)
 $
 imply $sigma = 0$---no charge accumulates at the boundary of a cavity.
 

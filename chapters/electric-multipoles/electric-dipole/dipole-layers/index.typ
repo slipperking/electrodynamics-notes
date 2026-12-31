@@ -142,9 +142,9 @@ Considering $va(r) in S without partial S$ so that the calculation of $rho$ need
 $ rho = -tau_perp pdv(, n_S) delta_S + sigma delta_S = rho_"dip" + rho_"surf", $
 identifying "above" with the side matching $vu(n)$ and "below" with the other,
 $
-  vu(n) times Delta va(E) = vu(n) times Delta va(E)_"dip" + vu(n) times Delta va(E)_"surf" = vu(n) times Delta va(E)_"dip"
+  vu(n) times [va(E)] = vu(n) times [va(E)_"dip"] + vu(n) times [va(E)_"surf"] = vu(n) times [va(E)_"dip"]
 $ <eq:electric-dipole-layer-pre-boundary-cross-product>
-since $Delta va(E)_"surf"$ is the precise change in electric field for a standard surface distribution $sigma$, which is parallel to $vu(n)$ by @sec:boundary-conditions.
+since $[va(E)_"surf"]$ is the precise change in electric field for a standard surface distribution $sigma$, which is parallel to $vu(n)$ by @sec:boundary-conditions.
 /* By Poisson's equation (@eq:poisson),
 $
   laplacian phi_"dip" = -rho_"dip" / epsilon_0 = tau_perp / epsilon_0 pdv(, n_S)delta
@@ -152,19 +152,19 @@ $
  */
 Similar to therein shall we fix a small disk $D$ of radius $epsilon > 0$ about $va(r)$, whence
 $
-  Delta phi_"dip" & = Delta phi_("dip", S without D) + Delta phi_("dip", D) = Delta phi_("dip", D) \
-  & = 1 / (4 uppi epsilon_0) Delta integral.triple_(D times (-, +)) (rho_"dip" (va(r)')) / xi dif^3 r' = - 1 / (4 uppi epsilon_0) Delta integral.triple_(D times (-, +)) (tau_perp (va(r)'_S) vu(n)(va(r)'_S)) / xi dot gradp delta_S (va(r)') dif^3 r' \
-  & = - Delta 1 / (4 uppi epsilon_0) integral.triple_(D times (-, +)) (tau_perp (va(r)'_S) vu(n)(va(r)'_S) dot gradp) / xi integral.double_D delta^3 (va(r)' - va(r)'') dif S'' dif^3 r' \
-  & = - Delta 1 / (4 uppi epsilon_0) integral.double_D integral.triple_(D times (-, +)) (tau_perp hat(n)_i) / xi partial_i delta^3 (va(r)' - va(r)'') dif^3 r' dif S'' \
-  & = - Delta 1 / (4 uppi epsilon_0) integral.double_D integral.triple_(D times (-, +)) [partial_i ((tau_perp hat(n)_i) / xi delta^3) - delta^3 partial_i (tau_perp hat(n)_i) / xi] dif^3 r' dif S'' \
-  & = Delta 1 / (4 uppi epsilon_0) integral.double_D [grad'' dot (tau_perp (va(r)''_S) vu(n)(va(r)''_S)) / xi - integral.surf_(partial [D times (-, +)]) (tau_perp vu(n)) / xi delta^3 dot dif va(S)'] dif S'' \
-  & = Delta 1 / (4 uppi epsilon_0) integral.double_D grad'' dot (tau_perp (va(r)''_S) vu(n)(va(r)''_S)) / xi dif S''
+  [phi_"dip"] & = [phi_("dip", S without D)] + [phi_("dip", D)] = [phi_("dip", D)] \
+  & = 1 / (4 uppi epsilon_0) [integral.triple_(D times (-, +)) (rho_"dip" (va(r)')) / xi dif^3 r'] = - 1 / (4 uppi epsilon_0) [integral.triple_(D times (-, +)) (tau_perp (va(r)'_S) vu(n)(va(r)'_S)) / xi dot gradp delta_S (va(r)') dif^3 r'] \
+  & = - [1 / (4 uppi epsilon_0) integral.triple_(D times (-, +)) (tau_perp (va(r)'_S) vu(n)(va(r)'_S) dot gradp) / xi integral.double_D delta^3 (va(r)' - va(r)'') dif S'' dif^3 r'] \
+  & = - [1 / (4 uppi epsilon_0) integral.double_D integral.triple_(D times (-, +)) (tau_perp hat(n)_i) / xi partial_i delta^3 (va(r)' - va(r)'') dif^3 r' dif S''] \
+  & = - [1 / (4 uppi epsilon_0) integral.double_D integral.triple_(D times (-, +)) [partial_i ((tau_perp hat(n)_i) / xi delta^3) - delta^3 partial_i (tau_perp hat(n)_i) / xi] dif^3 r' dif S''] \
+  & = [1 / (4 uppi epsilon_0) integral.double_D [grad'' dot (tau_perp (va(r)''_S) vu(n)(va(r)''_S)) / xi - integral.surf_(partial [D times (-, +)]) (tau_perp vu(n)) / xi delta^3 dot dif va(S)'] dif S''] \
+  & = [1 / (4 uppi epsilon_0) integral.double_D grad'' dot (tau_perp (va(r)''_S) vu(n)(va(r)''_S)) / xi dif S'']
 $
 wherein have we used the Divergence Theorem (@thm:divergence), and the observation that the support of $delta$, $va(r)' = va(r)''$, can only be attained when $va(r)'' in partial [D times (-, +)]$, which cannot occur with $D inter partial [D times (-, +)] = emptyset$. Hence, with a renaming of variables,
 $
-  Delta phi_"dip" & = Delta 1 / (4 uppi epsilon_0) integral.double_D divp (tau_perp (va(r)'_S) vu(n)(va(r)'_S)) / xi dif S' = 1 / (4 uppi epsilon_0) Delta integral.double_D [(tau_perp gradp 1 / xi + 1 / xi gradp tau_perp) dot vu(n) + tau_perp / xi divp vu(n)] dif S' \
-  &= Delta 1 / (4 uppi epsilon_0) integral.double_D [(tau_perp gradp 1 / xi + 1 / xi gradp tau_perp) dot vu(n) + tau_perp / xi divp vu(n)] dif S' \
-  &= Delta 1 / (4 uppi epsilon_0) integral.double_D (gradp tau_perp dot vu(n) + tau_perp divp vu(n)) / xi dif S' + Delta 1 / (4 uppi epsilon_0) integral.double_D tau_perp gradp 1 / xi dot dif va(S)'.
+  [phi_"dip"] & = [1 / (4 uppi epsilon_0) integral.double_D divp (tau_perp (va(r)'_S) vu(n)(va(r)'_S)) / xi dif S'] = 1 / (4 uppi epsilon_0) [integral.double_D [(tau_perp gradp 1 / xi + 1 / xi gradp tau_perp) dot vu(n) + tau_perp / xi divp vu(n)] dif S'] \
+  &= [1 / (4 uppi epsilon_0) integral.double_D [(tau_perp gradp 1 / xi + 1 / xi gradp tau_perp) dot vu(n) + tau_perp / xi divp vu(n)] dif S'] \
+  &= [1 / (4 uppi epsilon_0) integral.double_D (gradp tau_perp dot vu(n) + tau_perp divp vu(n)) / xi dif S'] + [1 / (4 uppi epsilon_0) integral.double_D tau_perp gradp 1 / xi dot dif va(S)'].
 $
 Since for any bounded $f$,
 $
@@ -172,27 +172,27 @@ $
 $
 is continuous, an application hereof gives
 $
-  Delta phi_"dip" & = Delta 1 / (4 uppi epsilon_0) integral.double_D tau_perp gradp 1 / xi dot dif va(S)' = -Delta 1 / (4 uppi epsilon_0) integral.double_D tau_perp (va(r)'_S)(va(xi)) / xi^3 dot dif va(S)'.
+  [phi_"dip"] & = [1 / (4 uppi epsilon_0) integral.double_D tau_perp gradp 1 / xi dot dif va(S)'] = -[1 / (4 uppi epsilon_0) integral.double_D tau_perp (va(r)'_S)(va(xi)) / xi^3 dot dif va(S)'].
 $
 For sufficiently small $epsilon$, $vu(n)$ and $tau_perp$ can be understood as approximately constant, thus
 $
-  Delta phi_"dip" & = Delta 1 / (4 uppi epsilon_0) integral.double_D tau_perp gradp 1 / xi dot dif va(S)' = -1 / (4 uppi epsilon_0) Delta [tau_perp (va(r)_S) vu(n)(va(r)_S) dot integral.double_D (va(xi)) / xi^3 dif S'],
+  [phi_"dip"] & = [1 / (4 uppi epsilon_0) integral.double_D tau_perp gradp 1 / xi dot dif va(S)'] = -1 / (4 uppi epsilon_0) [tau_perp (va(r)_S) vu(n)(va(r)_S) dot integral.double_D (va(xi)) / xi^3 dif S'],
 $
 where the integral on the right was computed in @ex:electric-field-at-point-for-uniformly-charged-disk to give
 $
-  Delta phi_"dip" & -> Delta tau_perp (va(r)) vu(n)(va(r)) dot plus.minus (vu(n)(va(r))) / (2 epsilon_0) &= tau_perp / epsilon_0,
+  [phi_"dip"] & -> [tau_perp (va(r)) vu(n)(va(r)) dot plus.minus (vu(n)(va(r))) / (2 epsilon_0)] &= tau_perp / epsilon_0,
 $ <eq:electric-dipole-layer-potential-dipole-term-boundary-potential>
 as $Delta va(r) -> 0$. Consequently,
 $
-  vu(n) times Delta va(E)_"dip" = 1 / epsilon_0 [grad tau_perp times vu(n)]
+  vu(n) times [va(E)_"dip"] = 1 / epsilon_0 [grad tau_perp times vu(n)]
   /* = -(grad_parallel + grad_perp) tau_perp / epsilon_0,\
-  vu(n) times Delta va(E)_"dip" = -vu(n) times grad_parallel tau_perp / epsilon_0 - vu(n) times vu(n)(vu(n) dot grad) tau_perp / epsilon_0 = grad_parallel tau_perp / epsilon_0 times vu(n) */
+  vu(n) times [va(E)_"dip"] = -vu(n) times grad_parallel tau_perp / epsilon_0 - vu(n) times vu(n)(vu(n) dot grad) tau_perp / epsilon_0 = grad_parallel tau_perp / epsilon_0 times vu(n) */
   = 1 / epsilon_0 [curl(tau_perp vu(n)) - tau_perp curl vu(n)] = (curl va(tau)_perp) / epsilon_0
 $
 By @eq:electric-dipole-layer-pre-boundary-cross-product,
 #theorem[Boundary Conditions for a Dipole Layer][
   $
-    vu(n) times Delta va(E) = (curl va(tau)_perp) / epsilon_0.
+    vu(n) times [va(E)] = (curl va(tau)_perp) / epsilon_0.
   $
 ]
 #todo[

@@ -28,28 +28,28 @@ Rather understandably, the expressions obtained above may give a _false_ impress
 $
   va(D)(va(r)) &= curl 1 / (4 uppi) integral.triple (curlp va(D)(va(r)')) / xi dV' - grad 1 / (4 uppi) integral.triple (divp va(D)(va(r)')) / xi dV' \
   &= curl 1 / (4 uppi) integral.triple (curlp va(P)(va(r)')) / xi dV' - grad 1 / (4 uppi) integral.triple (rho_f (va(r)')) / xi dV',
-$
+$ <eq:electric-displacement-field-helmoltz-decomposition>
 which brings ubiquitous clarity to the fact that $va(D)$ depends on the polarization.
 === Boundary Conditions on $va(D)$ <sec:boundary-conditions-electric-displacement-field>
 Much similar to the case of @sec:boundary-conditions, at the interface of polarized media it is frequent for charge to accumulate insomuch that a macroscopic limit gives rise to the typification thereof as a surface charge distribution.
 
 Considering such a surface $S$ to be the intersection of $partial R_"above", partial R_"below"$, the results in @sec:boundary-conditions give
 $
-  Delta va(E) = (sigma vu(n)) / epsilon_0.
+  [va(E)] = (sigma vu(n)) / epsilon_0.
 $
 Therefore,
 $
-  Delta va(D) = epsilon_0 Delta va(E) + Delta va(P) = sigma vu(n) + Delta va(P),
+  [va(D)] = epsilon_0 [va(E)] + [va(P)] = sigma vu(n) + [va(P)],
 $
 whence we obtain (by recognizing the definition in @sec:polarization, cf. @eq:dielectric-polarization-conditions)
 $
-  vu(n) dot Delta va(D) = sigma + Delta [vu(n) dot va(P)] &= sigma - vu(n)_"pt. below" dot va(P)_"above" - vu(n)_"pt. above" dot va(P)_"below" \
+  vu(n) dot [va(D)] = sigma + [vu(n) dot va(P)] &= sigma - vu(n)_"pt. below" dot va(P)_"above" - vu(n)_"pt. above" dot va(P)_"below" \
   &= sigma - sigma_("P due to above") - sigma_("P due to below") \
   &= sigma - sigma_"P" = sigma_f.
 $ <eq:dielectric-boundary-conditions-dot-product>
 Similarly,
 $
-  vu(n) times Delta va(D) = vu(n) times [epsilon_0 (sigma vu(n)) / epsilon_0 + Delta va(P)] = vu(n) times Delta va(P).
+  vu(n) times [va(D)] = vu(n) times [epsilon_0 (sigma vu(n)) / epsilon_0 + [va(P)]] = vu(n) times [va(P)].
 $ <eq:dielectric-boundary-conditions-cross-product>
 === Constitutive Relations between $va(P)$ and $va(E)$
 The polarization itself characterizes the polarization charge $rho_"P", sigma_"P"$. But without additional typification on the behavior of the free charge $rho_f$, the resolution of @eq:electric-displacement-field and @eq:electric-displacement-field-equations is rather ambiguous. In resolving such an ambiguity does one specify the _constitutive relations_ between $va(P)$ and $va(E)$. In particular an electric field _induces_ a polarization.

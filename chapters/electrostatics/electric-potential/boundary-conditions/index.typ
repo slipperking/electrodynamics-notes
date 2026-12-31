@@ -15,11 +15,11 @@ $
 $
 whence
 $
-  Delta E^perp = sigma / epsilon_0,
+  [E^perp] = sigma / epsilon_0,
 $
-where $Delta$ is the difference in traversing from below to above.
+wherein for any quantity $f$ the notation $[f] = f_"above" - f_"below"$ shall be used to denote the _jump across the interface_.
 
-In essence, the normal component of the electric field is discontinuous across a surface charge. To extract a more complete picture of $Delta va(E)$ in its entirety, it becomes necessary to examine the tangential components $E^parallel_"above/below"$.
+In essence, the normal component of the electric field is discontinuous across a surface charge. To extract a more complete picture of $[va(E)]$ in its entirety, it becomes necessary to examine the tangential components $E^parallel_"above/below"$.
 
 #figure-wrapper[
   #figure(
@@ -253,12 +253,12 @@ $
 $
 entailing the normal component as the sole component in the difference:
 $
-  Delta va(E) = sigma / epsilon_0 vu(n) ==> Delta grad phi = -sigma / epsilon_0 vu(n) ==> Delta grad phi dot vu(n) = Delta pdv(phi, n) = -sigma / epsilon_0,
+  [va(E)] = sigma / epsilon_0 vu(n) ==> [grad phi] = -sigma / epsilon_0 vu(n) ==> [grad phi] dot vu(n) = [pdv(phi, n)] = -sigma / epsilon_0,
 $ <eq:electrostatic-surface-boundary-matching-condition>
 where $pdv(phi, n)$ is the normal derivative. @eq:electrostatic-surface-boundary-matching-condition is the _boundary matching condition_ for a surface charge distribution.
 
 We provide an alternate proof that better aligns @eq:electrostatic-surface-boundary-matching-condition with @thm:gauss-law.
-#proof(collapsed: true)[of $sigma / epsilon_0 = vu(n) dot Delta va(E)$][
+#proof(collapsed: true)[of $sigma / epsilon_0 = vu(n) dot [va(E)]$][
   The surface density distribution can be written as a distributional volumetric density with
   $
     rho(va(r)) = sigma(va(r)_S) delta_S (va(r)),
@@ -290,16 +290,16 @@ We provide an alternate proof that better aligns @eq:electrostatic-surface-bound
     epsilon_0 (va(E)_"above" - va(E)_"below") dot vu(n) = sigma. qedhere
   $
 ]
-#proof(collapsed: true)[of $0 = vu(n) times Delta va(E)$][
+#proof(collapsed: true)[of $0 = vu(n) times [va(E)]$][
   We use integration by parts and $curl va(E) = 0$ to obtain (for any test function $va(psi)$)
   $
     0 &= integral.triple_(RR^3) va(psi) dot (curl va(E)) dif^3 r = integral.triple_(RR^3) va(E) dot (curl va(psi)) dif^3 r \
     & = (integral.triple_"above" + integral.triple_"below") va(E) dot (curl va(psi)) dif^3 r \
     & = integral.double_S (va(psi) times va(E)_"above") dot dSv_"pointing below" + integral.triple_"above" va(psi) dot (curl va(E)) dif^3 r \
     &wide wide + "" integral.double_S (va(psi) times va(E)_"below") dot dSv_"pointing above" + integral.triple_"below" va(psi) dot (curl va(E)) dif^3 r \
-    &= integral.double_S (va(psi) times Delta va(E)) dot dSv_"pointing below" = integral.double_S (vu(n)_"above" times Delta va(E)) dot va(psi) dS.
+    &= integral.double_S (va(psi) times [va(E)]) dot dSv_"pointing below" = integral.double_S (vu(n)_"above" times [va(E)]) dot va(psi) dS.
   $
-  Therefore, choosing $va(psi) = vu(n)_"above" times Delta va(E)$, we obtain
+  Therefore, choosing $va(psi) = vu(n)_"above" times [va(E)]$, we obtain
   $
     0 = integral.surf psi^2 dS,
   $

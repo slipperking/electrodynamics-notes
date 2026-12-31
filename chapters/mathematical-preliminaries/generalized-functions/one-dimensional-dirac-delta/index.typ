@@ -101,6 +101,7 @@ $
 #proof(collapsed: true)[of the Fourier identity (alternative 2)][
   #todo[Decide upon the prospect of doing an alternative one of greater directness.]
 ]
+==== The Heaviside Function <sec:heaviside-function>
 With consideration of the present coverage, it is natural to consider the result of integrating $delta$. In accordance, appealing somewhat to heuristics, let
 $
   tilde(Theta)(x) = cases(0 & quad "if" x < 0, 1 & quad "if" x > 0),
