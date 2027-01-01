@@ -2,7 +2,7 @@
 #show: docs-subchapter.with(
   ..dargs("Polarization"),
 )
-_Polarization_ describes the internal charge arrangement occurring in the presence of an external field. It also describes the function $va(P)(va(r))$ characterizing this arrangement. We first specify the source of $va(E)_"ext"$ in @eq:dielectric-total-field-decomposition by $rho_f$, known historically as the _free charge_. The source of $va(E)_"self"$ is known as the _bound charge_, or the _polarization charge_ and is denoted by $rho_"P"$. The total charge density is then
+_Polarization_ describes the internal charge arrangement occurring in the presence of an external field, characterized macroscopically by a microscopic separation of opposite _bound_ charges within otherwise electrically neutral matter. It also describes the function $va(P)(va(r))$ characterizing this arrangement. We first specify the source of $va(E)_"ext"$ in @eq:dielectric-total-field-decomposition by $rho_f$, known historically as the _free charge_. The source of $va(E)_"self"$ is known the _bound charge_, or the _polarization charge_ and is denoted by $rho_"P"$. The total charge density is then
 $
   rho(va(r)) = rho_f (va(r)) + rho_"P" (va(r)).
 $

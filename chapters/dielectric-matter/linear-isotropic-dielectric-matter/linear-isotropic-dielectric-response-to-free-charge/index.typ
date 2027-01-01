@@ -13,3 +13,11 @@ $
   va(E)_rho = va(E)_"in vacuum" / kappa, wide phi = phi_"in vacuum" / kappa.
 $
 It is imperative to apprehend the import of the distinction $va(E)_"total" != va(E)_rho$; upon the given dielectric will there accumulate a polarization charge on the boundary ($sigma_"P"$), the effects whereof we have yet to consider in contributing to $va(E)_"total"$. These qualifications shall be expounded upon in @todo.
+==== A Parallel-Plate Capacitor with a Separating Dielectric
+An application we entertain is the capacitance $C = Q / (Delta phi)$ of a two-conductor plate capacitor (see @thm:capacitance-of-a-parallel-plate-capacitor), but where a dielectric of constant $kappa$ is inserted to fill the space between the plates (and such that each conductor is isolated insofar as the carried charge remains fixed at $Q$).
+
+The conductor surface charge may be apprehended to be fixed free charge $sigma_f$ in the dielectric arrangement. Gauss' Law (@thm:dielectric-gauss-law) implies
+$
+  Q = integral.double va(D) dot dSv.
+$
+To simplify the proceedings we will make several approximative assumptions: the uniformity of $sigma_f$ and that of $va(D)$.

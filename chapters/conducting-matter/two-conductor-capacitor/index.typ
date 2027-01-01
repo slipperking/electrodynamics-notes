@@ -68,8 +68,8 @@ Perhaps the most ubiquitous example of a two-conductor capacitor is the capacito
   $
     C approx (epsilon_0 A) / d
   $
-  when sufficiently far from the boundary, whereupon fringing effects are negligible. In consideration of fringing effects, the aforementioned under-approximates the capacitance.
+  when sufficiently far from the boundary, whereupon fringing effects are negligible. In consideration of fringing effects, the aforementioned _under-approximates_ the capacitance.
 ] <thm:capacitance-of-a-parallel-plate-capacitor>
-The proof hereof shall be deferred to @sec:energy-and-force-of-a-system-of-conductors.
+The (somewhat heuristic) proof hereof shall be deferred to @sec:energy-and-force-of-a-system-of-conductors.
 
 Earth's self-capacitance is estimated (by @eq:self-capacitance-of-a-sphere) to be approximately $qty("710", "uF")$. Yet humans are able to create ultracapacitors with capacitances up to some $qty("12000", "F")$. The two describe somewhat different quantities but does shines light on the importance of the mutual capacity contribution.

@@ -29,14 +29,17 @@ The use of energy gives a concise resolution to the substantiation behind the ap
   $
   The Cauchy--Schwarz theorem (see @slipperking2025complexanalysis, and in particular Hilbert Spaces) entails
   $
-    Delta phi = integral_0^d E_z dz = chev(E_z, 1) <= norm(E_z) norm(1) = sqrt(integral_0^d E_z^2 dz) sqrt(integral_0^d dz),\
+    abs(Delta phi) = abs(integral_0^d E_z dz) = abs(chev(E_z, 1)) <= norm(E_z) norm(1) = sqrt(integral_0^d E_z^2 dz) sqrt(integral_0^d dz),\
     integral_0^d E_z^2 dz >= (Delta phi)^2 / d,
   $
   whereby
   $
     1 / 2 C (Delta phi)^2 >= epsilon_0 / 2 (Delta phi)^2 / d A ==> C >= (epsilon_0 A) / d.
   $
-  #todo()
+  Now we consider the _heuristic_ effect of $d << sqrt(A)$. The results in @ex:electric-field-of-two-parallel-planes give rise to a constant electric field of strength $(Delta phi) / d$ between two infinite conducting planes of opposite charge. Because the aforementioned is equivalent (aside from a scaling, which preserves the linearity of $phi$) to $d << sqrt(A)$, we may assume here that $(Delta phi) / d approx E approx sigma / epsilon_0$. Then applying $integral.double_(S times {0}) dS$ implies
+  $
+    (A Delta phi) / d approx Q / epsilon_0 ==> C approx (epsilon_0 A) / d. qedhere
+  $
 ]
 
 It has been previously determined the force experienced by a surface charge distribution due to an electric field in @sec:boundary-conditions to be (where the variables have been renamed to better suit our present purposes)
